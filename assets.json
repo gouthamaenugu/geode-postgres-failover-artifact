@@ -22,7 +22,7 @@
     "working_dir": "."
   },
   "history": {
-    "bytes": 417713,
+    "bytes": 432088,
     "commands": [
       [
         "scripts/verify_managed_history.py",
@@ -33,8 +33,8 @@
         "canonical-smoke"
       ]
     ],
-    "file": "managed-history-review.tar.gz",
-    "sha256": "48129027cd4f616382b166100d8d93bdf26b03822bd7c02080a9d32adc15b477",
+    "file": "managed-history-public-v1.tar.gz",
+    "sha256": "ebdfcd34e89355e9dd8ae8fbe368ac9a6243bcace47ef95659c0d8dc51b36931",
     "working_dir": "managed-history"
   },
   "operating": {

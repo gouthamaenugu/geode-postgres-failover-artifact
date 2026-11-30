@@ -65,7 +65,7 @@ def main():
     parser.add_argument("--list",action="store_true")
     parser.add_argument("--assets",type=Path,default=ROOT/"release-assets")
     parser.add_argument("--fetch",action="store_true",help="Download missing assets from the GitHub release")
-    parser.add_argument("--tag",default="v1.0.0")
+    parser.add_argument("--tag",default="v1.0.1")
     parser.add_argument("--check-only",action="store_true",help="Verify archive hashes without numerical replay")
     parser.add_argument("--figures",type=Path,help="Regenerate the operating-challenge figures with Matplotlib")
     args=parser.parse_args()

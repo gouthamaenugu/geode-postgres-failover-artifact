@@ -83,6 +83,15 @@
       },
       "public_sha256": "c21182f938da0cbf6efdab0d58ec76be5f9ce2db9bddb6ef154df470dc932eea"
     },
+    "history": {
+      "description": "Cleared tar owner, group and timestamps. File bodies and their package manifest are unchanged.",
+      "equal_regular_members": 32,
+      "input_name": "managed-history-review.tar.gz",
+      "input_sha256": "48129027cd4f616382b166100d8d93bdf26b03822bd7c02080a9d32adc15b477",
+      "member_manifest_sha256": "dbc02ea7a40260329ed4ecb6677efaa0bad4aeba42f7b2c67fa917e564b27118",
+      "members": {},
+      "public_sha256": "ebdfcd34e89355e9dd8ae8fbe368ac9a6243bcace47ef95659c0d8dc51b36931"
+    },
     "operating": {
       "description": "Addresses in recorded endpoints and source defaults mapped consistently to TEST-NET-1. Affected release-local content hashes regenerated.",
       "input_name": "operating-challenge-review.tar.gz",

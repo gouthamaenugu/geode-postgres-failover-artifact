@@ -1,0 +1,60 @@
+{
+  "archive_headers_and_contents": {
+    "cap-sensitivity-public-v1.tar.gz": {
+      "file_bodies": 314,
+      "gzip_headers": 13,
+      "tar_archives": 1,
+      "tar_headers": 314
+    },
+    "distributed-linux-public-v1.tar.gz": {
+      "file_bodies": 179,
+      "gzip_headers": 7,
+      "tar_archives": 1,
+      "tar_headers": 179
+    },
+    "geode-cache-review-artifact.tar.gz": {
+      "file_bodies": 3223,
+      "gzip_headers": 393,
+      "tar_archives": 1,
+      "tar_headers": 3223
+    },
+    "managed-history-public-v1.tar.gz": {
+      "file_bodies": 32,
+      "gzip_headers": 1,
+      "tar_archives": 1,
+      "tar_headers": 32
+    },
+    "operating-challenge-public-v1.tar.gz": {
+      "file_bodies": 637,
+      "gzip_headers": 29,
+      "tar_archives": 1,
+      "tar_headers": 637
+    },
+    "primary-revision-review.tar": {
+      "file_bodies": 211,
+      "gzip_headers": 128,
+      "tar_archives": 1,
+      "tar_headers": 211
+    },
+    "receipt-age-review.tar.gz": {
+      "file_bodies": 221,
+      "gzip_headers": 121,
+      "tar_archives": 1,
+      "tar_headers": 221
+    },
+    "recovery-pilots-review.tar.gz": {
+      "file_bodies": 197,
+      "gzip_headers": 1,
+      "tar_archives": 1,
+      "tar_headers": 197
+    }
+  },
+  "checks": "success",
+  "git_tree_counts": {
+    "file_bodies": 126,
+    "gzip_headers": 12
+  },
+  "managed_history_member_equivalence": "dbc02ea7a40260329ed4ecb6677efaa0bad4aeba42f7b2c67fa917e564b27118",
+  "private_provider_tokens_compared": 8,
+  "scope": "Release asset headers and payloads, and the Git input tree before this report was added. The SHA256SUMS manifest was regenerated to cover this report."
+}
