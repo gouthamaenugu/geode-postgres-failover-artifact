@@ -4,10 +4,11 @@ The artifact contains synthetic PostgreSQL 18.7 and Apache Geode 2.0.3 observati
 
 ## Replay
 
-Use Python 3.12 or later. The repository-local check uses the standard library. The distributed scorers also import the study's pinned Psycopg dependency. Install Matplotlib to regenerate the operating figures.
+Use CPython 3.11.15 for the v1.1.0 replay. The frozen scorers compare their numerical output with exact stored reference values. The repository-local check uses the standard library. The distributed scorers also import the study's pinned Psycopg dependency. Install Matplotlib to regenerate the operating figures.
 
 ```sh
-python3 -m venv .venv
+python3.11 -m venv .venv
+.venv/bin/python -c 'import sys; assert sys.version_info[:3] == (3, 11, 15)'
 .venv/bin/pip install -r requirements.txt matplotlib
 .venv/bin/python replay.py --list
 .venv/bin/python replay.py revision
