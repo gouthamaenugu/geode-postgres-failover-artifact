@@ -42,6 +42,8 @@ class AdaptiveBudgetView:
 
 
 def schedule(args):
+    if args.adaptive_supplement:
+        return [(971,"cold-high",p) for p in ("page","adaptive","hardened","demand12")]
     if args.adaptive_counted:
         from adaptive_campaign import schedule as campaign
         return campaign()
@@ -52,7 +54,7 @@ def schedule(args):
 
 def freeze(run, args):
     baseline = json.loads((PROJECT/"challenge-base-digests.json").read_text())
-    names = dict.fromkeys([*baseline,*EXTRA])
+    names = dict.fromkeys([*baseline,*EXTRA, *(["ADAPTIVE_SUPPLEMENT_PROTOCOL.md"] if args.adaptive_supplement else [])])
     hashes = {}
     for name in names:
         source, target = PROJECT/name,run/"frozen-source"/name
@@ -63,7 +65,8 @@ def freeze(run, args):
             raise ValueError(f"Unexpected baseline change in {name}")
     write_json(run/"protocol.json", {"baseline":BASE,"baseline_exceptions":sorted(ALLOWED_UPDATES),
         "source_sha256":hashes,"smoke":args.smoke or args.adaptive_smoke,"schedule":schedule(args),"rate_Bps":CAP,
-        "primary":args.primary,"winner":args.winner, "adaptive_limits":asdict(args.limits) if args.adaptive_smoke or args.adaptive_counted else None,
+        "primary":args.primary,"winner":args.winner, "adaptive_limits":asdict(args.limits) if args.adaptive_smoke or args.adaptive_counted or args.adaptive_supplement else None,
+        "supplemental_block":971 if args.adaptive_supplement else None,
         "workloads":{r:{a:asdict(workload(r,a)) for _,rr,a in schedule(args) if rr==r} for r in REGIMES}})
 
 
@@ -74,6 +77,7 @@ def main():
     modes.add_argument("--counted",action="store_true")
     modes.add_argument("--adaptive-smoke", action="store_true")
     modes.add_argument("--adaptive-counted", action="store_true")
+    modes.add_argument("--adaptive-supplement", action="store_true")
     p.add_argument("--sql-capacity-qps", type=float, help="Pre-fault SQL throughput estimate")
     p.add_argument("--decode-mibps", type=float, help="Pre-fault conservative decode throughput estimate")
     p.add_argument("--primary",default="192.0.2.10")
@@ -83,15 +87,16 @@ def main():
     p.add_argument("--geode-project", type=Path, help="Absolute study checkout on the cache guest")
     p.add_argument("--geode-ssh-config", type=Path)
     args=p.parse_args()
+    adaptive = args.adaptive_smoke or args.adaptive_counted or args.adaptive_supplement
     if bool(args.geode_host) != bool(args.geode_project):
         p.error("--geode-host and --geode-project must be supplied together")
-    if args.geode_host and not (args.adaptive_smoke or args.adaptive_counted):
+    if args.geode_host and not adaptive:
         p.error("Use adaptive smoke for separate-host service; the original counted protocol colocates Geode")
-    if args.adaptive_counted and not args.geode_host:
+    if (args.adaptive_counted or args.adaptive_supplement) and not args.geode_host:
         p.error("The three-host protocol requires a separate cache host")
     args.limits = Limits(sql_capacity_qps=args.sql_capacity_qps,
                          decode_Bps=args.decode_mibps*MIB if args.decode_mibps is not None else None)
-    run=new_run("adaptive-operating-counted" if args.adaptive_counted else "adaptive-operating-smoke" if args.adaptive_smoke else
+    run=new_run("adaptive-cold-supplement" if args.adaptive_supplement else "adaptive-operating-counted" if args.adaptive_counted else "adaptive-operating-smoke" if args.adaptive_smoke else
                 "operating-challenge-smoke" if args.smoke else "operating-challenge")
     print("Evidence",run,flush=True)
     freeze(run,args)
@@ -99,7 +104,7 @@ def main():
     try:
         cap = None
         view = budget
-        if args.adaptive_smoke or args.adaptive_counted:
+        if adaptive:
             try:
                 cap = provision(budget, args.limits.scanner_Bps)
             except (OSError, ValueError, subprocess.SubprocessError) as exc:
@@ -140,7 +145,7 @@ def main():
                     trial(path,geode,reader,protocol,policy,block,epoch,keys_for("cold",protocol.resident_keys),
                           regime=regime,companion=client,lab_factory=lab,
                           scanner_cap=cap, adaptive_limits=args.limits,
-                          pin_no_prefix=args.adaptive_smoke or args.adaptive_counted,
+                          pin_no_prefix=adaptive,
                           archive_wal=block==951 and policy=="hardened")
                 except Exception as exc:
                     client.stop_sampling.set()
@@ -150,7 +155,7 @@ def main():
                     write_json(run/"failures.json",failures)
                     if args.smoke or args.adaptive_smoke:
                         raise
-        if args.adaptive_smoke or args.adaptive_counted:
+        if adaptive:
             episodes = []
             for block, regime, policy in schedule(args):
                 episode = run / regime / f"{block}-{policy}"

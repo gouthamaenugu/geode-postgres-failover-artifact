@@ -1,60 +1,164 @@
 {
   "archive_headers_and_contents": {
+    "adaptive-cold-971-review.tar.gz": {
+      "file_bodies": 157,
+      "gzip_headers": 4,
+      "physical_tar_headers": 169,
+      "tar_archives": 1,
+      "tar_headers": 169
+    },
+    "adaptive-three-host-review.tar.gz": {
+      "file_bodies": 1546,
+      "gzip_headers": 139,
+      "physical_tar_headers": 1679,
+      "tar_archives": 1,
+      "tar_headers": 1679
+    },
     "cap-sensitivity-public-v1.tar.gz": {
       "file_bodies": 314,
       "gzip_headers": 13,
+      "physical_tar_headers": 314,
       "tar_archives": 1,
       "tar_headers": 314
+    },
+    "controlled-span-service-review.tar.gz": {
+      "file_bodies": 1416,
+      "gzip_headers": 50,
+      "physical_tar_headers": 2370,
+      "tar_archives": 1,
+      "tar_headers": 1416
     },
     "distributed-linux-public-v1.tar.gz": {
       "file_bodies": 179,
       "gzip_headers": 7,
+      "physical_tar_headers": 179,
       "tar_archives": 1,
       "tar_headers": 179
+    },
+    "fence-contention-review.tar": {
+      "file_bodies": 59,
+      "physical_tar_headers": 59,
+      "tar_archives": 1,
+      "tar_headers": 59
     },
     "geode-cache-review-artifact.tar.gz": {
       "file_bodies": 3223,
       "gzip_headers": 393,
+      "physical_tar_headers": 3271,
       "tar_archives": 1,
       "tar_headers": 3223
+    },
+    "intermediate-rate-common-cap-review.tar.gz": {
+      "file_bodies": 619,
+      "gzip_headers": 25,
+      "physical_tar_headers": 619,
+      "tar_archives": 1,
+      "tar_headers": 619
     },
     "managed-history-public-v1.tar.gz": {
       "file_bodies": 32,
       "gzip_headers": 1,
+      "physical_tar_headers": 32,
       "tar_archives": 1,
       "tar_headers": 32
     },
     "operating-challenge-public-v1.tar.gz": {
       "file_bodies": 637,
       "gzip_headers": 29,
+      "physical_tar_headers": 637,
       "tar_archives": 1,
       "tar_headers": 637
     },
     "primary-revision-review.tar": {
       "file_bodies": 211,
       "gzip_headers": 128,
+      "physical_tar_headers": 211,
       "tar_archives": 1,
       "tar_headers": 211
     },
     "receipt-age-review.tar.gz": {
       "file_bodies": 221,
       "gzip_headers": 121,
+      "physical_tar_headers": 221,
       "tar_archives": 1,
       "tar_headers": 221
     },
     "recovery-pilots-review.tar.gz": {
       "file_bodies": 197,
       "gzip_headers": 1,
+      "physical_tar_headers": 197,
       "tar_archives": 1,
       "tar_headers": 197
+    },
+    "write-window-real-commit-review.tar.gz": {
+      "file_bodies": 443,
+      "gzip_headers": 11,
+      "physical_tar_headers": 443,
+      "tar_archives": 1,
+      "tar_headers": 443
+    },
+    "write-window-sql-four-second-review.tar.gz": {
+      "file_bodies": 137,
+      "gzip_headers": 1,
+      "physical_tar_headers": 140,
+      "tar_archives": 1,
+      "tar_headers": 137
     }
   },
   "checks": "success",
+  "clean_numerical_replay": {
+    "cloud_span_figure_generator_sha256": "061036fd63451fa5893a53f75d1ebacc6f904a9d1f77c745c807f185bde5e76a",
+    "completed": [
+      "revision",
+      "adaptive",
+      "adaptive-971",
+      "controlled-service",
+      "distributed",
+      "early-trials",
+      "fence",
+      "history",
+      "intermediate",
+      "operating",
+      "pilots",
+      "primary",
+      "receipt-age",
+      "sensitivity",
+      "write-window",
+      "write-window-sql4"
+    ],
+    "corrected_cloud_span_axis_from_clean_archive": "Companion completions/s",
+    "original_file_and_parts_transport_checked": true,
+    "separate_wal_span_native_checks": 5,
+    "three_host_native_sets": 3
+  },
   "git_tree_counts": {
-    "file_bodies": 126,
+    "file_bodies": 230,
     "gzip_headers": 12
   },
-  "managed_history_member_equivalence": "dbc02ea7a40260329ed4ecb6677efaa0bad4aeba42f7b2c67fa917e564b27118",
-  "private_provider_tokens_compared": 8,
-  "scope": "Release asset headers and payloads, and the Git input tree before this report was added. The SHA256SUMS manifest was regenerated to cover this report."
+  "git_tree_counts_scope": "Repository payload immediately before adding this attestation and its checksum.",
+  "private_provider_tokens_compared": 11,
+  "repository_inventory_before_attestation_sha256": "f1a8d76061e32d2ff8c2614d208ad5f13152c945dc789a84316b8c812f716f69",
+  "scope": "Case-specific pattern, identifier and metadata checks; no positive match.",
+  "verified_transport": {
+    "adaptive-three-host-review.tar.gz": {
+      "parts": [
+        {
+          "bytes": 79691776,
+          "file": "adaptive-three-host-review.tar.gz.part001",
+          "sha256": "c6a11e35f2a79b8f4b2e32b8a2f6165d80d112fe1917290c12b0a000639e3cfc"
+        },
+        {
+          "bytes": 79691776,
+          "file": "adaptive-three-host-review.tar.gz.part002",
+          "sha256": "4f226e371f14ea44ca8cc03e018e05fe78f36e570fc73d32c624d74eaa58c57a"
+        },
+        {
+          "bytes": 68383854,
+          "file": "adaptive-three-host-review.tar.gz.part003",
+          "sha256": "fc258f80f13d2b3a4b7d2959d86bb315e7c36147288b372f5bddcbed5eb8eefb"
+        }
+      ],
+      "reassembled_sha256": "aca45bf4b5ecad19224f69e294b2040b1555fade538ac0365e8553f829981c3f"
+    }
+  }
 }

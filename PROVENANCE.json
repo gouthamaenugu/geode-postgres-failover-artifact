@@ -622,8 +622,8 @@
       "public_sha256": "d669db7604d3b329ee17840d628f4e2abec809b169086ac1662d1443ca8f2328"
     },
     "src/operating_challenge.py": {
-      "original_sha256": "0170972e2bc34412eece8beb90faca1348a90e5306c94e4087ba7db449ca021b",
-      "public_sha256": "0ff29420c9efabbe1e94eec7690328a5c72ee970d4a693d24e4e2a34eb10be9e"
+      "original_sha256": "9fd9253c1b5d4b9c8ebe24285a7c7a21213875d49b4da5a206a3b051d65f6c2d",
+      "public_sha256": "3c2d6c52231e01c2436cc1e4a1c96359281a7da33fc6646490eb5fd80954af6e"
     },
     "src/score_operating.py": {
       "original_sha256": "e3cc194662e38f798c129e3b0ff868cced3c1839f0f9901ba40c9e309c950be0",

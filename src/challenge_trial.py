@@ -333,8 +333,13 @@ def trial(path, geode, reader, protocol, policy, block, epoch, keys, *, regime, 
             write_ok = scalar(winner, "SELECT count(*) = 1 FROM write_probe")
             if archive_wal and arm == "hybrid" and not worker_failed and winner_instance:
                 from adaptive_campaign import save_wal
-                save_wal(path, lab.standby_dir/"pg_wal", promotion["origin_tli"], floor, cut,
-                         reader, winner_instance.system_identifier)
+                try:
+                    save_wal(path, lab.standby_dir/"pg_wal", promotion["origin_tli"], floor, cut,
+                             reader, winner_instance.system_identifier)
+                except (OSError, ValueError) as exc:
+                    # A later checkpoint can recycle an old file after the reader closes.
+                    # Keep all foreground observations even if the optional byte copy fails.
+                    write_json(path/"wal-archive-error.json", {"error": str(exc), "after_timing": True})
             data_dirs = [lab.data_dirs[role] for role in getattr(lab, "local_roles", lab.data_dirs)]
 
     usage = delta(before, after)

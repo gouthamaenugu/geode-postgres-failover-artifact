@@ -1,0 +1,14 @@
+{
+  "reason": "Optional final, physically separated WAL placement agreed before any cloud sweep arm",
+  "sources": {
+    "src/controlled_span.py": "c14f5b4a3bab290184a0cc5140a074f1aff545fd9a94fdba177d903acb46fc93",
+    "span-campaign/audit.py": "8f47d3239ed9395797e228d0f182faa71fe96039f5e77f388201235e328c8bf4",
+    "span-campaign/campaign.py": "a91c7f9bd56aa5570351f9d39f6fd936d5d6611a2f0e06925bc19d7d62cc4b17",
+    "span-campaign/prepare_trial.py": "4f7b6d8c78336f2f65edc340202797abe589d6fc77569df8d01f9eed7a5753e9",
+    "span-campaign/span_residency.py": "e594671843d2d199b35289448da272b410e7a9118e365586ffa29efd76bcbe70",
+    "span-campaign/split_wal.py": "932deefd994a5b8a45b219ccfceb8f484e35b9f30e18f4696dbe28911ffeab63",
+    "span-campaign/run.sh": "71043536aec0d0104d95a8a8f155107872dfc5d75474b0c9b68dc1177fc2e95f",
+    "span-campaign/stage.sh": "ed82c9e0161d9226fcc47f4037867637c0d00fe3b9e1225093888759b5a6f2a5",
+    "span-campaign/PROTOCOL.md": "188db72f4aba2fd4d90609185cde0ef00744d86254a2b8a1d6d21fd17df574f0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "promotion": {
+    "origin_tli": 1,
+    "target_tli": 2,
+    "fork_lsn": 487965048,
+    "replay_end": 487965048,
+    "ancestor_end": 487965048,
+    "history": "1\t0/1D15C178\tno recovery target specified\n"
+  },
+  "starts": {
+    "4": 483883832,
+    "16": 471186824,
+    "32": 454400352,
+    "64": 420835680,
+    "160": 320141640
+  },
+  "data_device": "253:0",
+  "wal_device": "253:16",
+  "settings": [
+    "data",
+    "sync",
+    "PostgreSQL 18.7 on aarch64-unknown-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit"
+  ],
+  "system_identifier": "7714022628366600141"
+}

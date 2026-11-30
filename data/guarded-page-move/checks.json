@@ -1,0 +1,43 @@
+{
+  "cut": 50370640,
+  "promotion": {
+    "ancestor_end": 50370640,
+    "fork_lsn": 50370640,
+    "history": "1\t0/3009850\tno recovery target specified\n",
+    "origin_tli": 1,
+    "replay_end": 50370640,
+    "target_tli": 2
+  },
+  "published": true,
+  "rows": {
+    "1": {
+      "lower": 50335184,
+      "origin_block": 0,
+      "page_end": 25133152,
+      "raw_xmax": 0,
+      "returned_digest": "4d3ce487907df7c82875b924d841f0a3d576492e4d589b734abbd71d966151a8",
+      "route": "certified",
+      "sql_digest": "4d3ce487907df7c82875b924d841f0a3d576492e4d589b734abbd71d966151a8",
+      "upper": 50351256,
+      "winner_block": 0
+    },
+    "117": {
+      "returned_digest": "bc9d580ae18748b2e1583eff72633a43d5564fb63b7e699b08380d1d4d385bcc",
+      "route": "source",
+      "sql_digest": "bc9d580ae18748b2e1583eff72633a43d5564fb63b7e699b08380d1d4d385bcc",
+      "winner_block": 32
+    },
+    "17": {
+      "lower": 50335184,
+      "origin_block": 16,
+      "page_end": 50369728,
+      "raw_xmax": 0,
+      "returned_digest": null,
+      "route": "source",
+      "sql_digest": null,
+      "upper": 50351256,
+      "winner_block": null
+    }
+  },
+  "verified": true
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "actual_span": 4197616,
+    "cut": 54709400,
+    "records": 631,
+    "setup_s": 0.3641434580058558,
+    "start": 50511784,
+    "target_mib": 4
+  },
+  {
+    "actual_span": 16780440,
+    "cut": 67292224,
+    "records": 2414,
+    "setup_s": 0.39690120800514705,
+    "start": 50511784,
+    "target_mib": 16
+  },
+  {
+    "actual_span": 33558704,
+    "cut": 84070488,
+    "records": 4791,
+    "setup_s": 0.44110779200855177,
+    "start": 50511784,
+    "target_mib": 32
+  },
+  {
+    "actual_span": 67114088,
+    "cut": 117625872,
+    "records": 9546,
+    "setup_s": 0.5216703339974629,
+    "start": 50511784,
+    "target_mib": 64
+  },
+  {
+    "actual_span": 167773096,
+    "cut": 218284880,
+    "records": 23808,
+    "setup_s": 0.9690699579950888,
+    "start": 50511784,
+    "target_mib": 160
+  }
+]

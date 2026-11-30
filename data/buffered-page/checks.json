@@ -1,0 +1,26 @@
+{
+  "L": 50331688,
+  "U": 50359336,
+  "before": {
+    "buffer_lsn": 25052656,
+    "dirty": false,
+    "file_lsn": 25052656,
+    "sql_value": "before"
+  },
+  "block": 0,
+  "cut": 50367784,
+  "replayed": {
+    "buffer_lsn": 50367744,
+    "dirty": true,
+    "file_lsn": 25052656,
+    "sql_value": "after"
+  },
+  "target": 50367784,
+  "winner": {
+    "buffer_lsn": 50367744,
+    "dirty": true,
+    "file_lsn": 25052656,
+    "sql_value": "after"
+  },
+  "xmax": 0
+}

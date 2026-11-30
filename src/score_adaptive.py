@@ -68,6 +68,20 @@ def audit_selection(folder, metrics, limits):
         verify(cold<=limits["max_cold_B"] and forecast < decision["timeout_s"] <= limits["max_scan_s"],
                "Recovered WAL computation exceeded claim")
         native = [load(f) for f in folder.glob("wal-io-*.json")]
+        result = bg["result"]
+        if result["proof"]["complete"]:
+            attestation=load(folder/"managed-binding.json")
+            resource=load(folder/"resources.json")
+            times=result["guard_timing"]
+            cap=decision["cap"]
+            observed_group="0::"+cap["group"].removeprefix("/sys/fs/cgroup")
+            verify(attestation["staged"]==attestation["winner"] and
+                   all(isinstance(times.get(k),int) and times[k]>=0 for k in
+                       ("checked_binding_ns","verified_winner_before_ns","verified_winner_after_ns")) and
+                   times["scanner_group"]==cap["group"] and times["scanner_Bps"]==limits["scanner_Bps"] and
+                   resource["worker_after"]["cgroup"]==observed_group and
+                   all(s["system_identifier"]==attestation["winner"]["system_identifier"] for s in native),
+                   "Complete proof lacks source/cap attestation")
         verify(len(native)<=1 and all((s["timeline"],s["floor"],s["cut"]) ==
                (survey["timeline"],survey["start"],survey["cut"]) for s in native),
                "Native decoder exceeded admitted span")
@@ -95,7 +109,10 @@ def paired(values):
 
 def score(run):
     design=load(run/"protocol.json")
-    if not design["smoke"]:
+    if design.get("supplemental_block")==971:
+        verify(design["schedule"]==[[971,"cold-high",p] for p in ("page","adaptive","hardened","demand12")],
+               "Supplemental schedule drift")
+    elif not design["smoke"]:
         verify(design["schedule"]==[list(v) for v in schedule()], "Counted schedule drift")
     for name,digest in design["source_sha256"].items():
         verify(sha256((run/"frozen-source"/name).read_bytes()).hexdigest()==digest, "Frozen source mismatch")
@@ -138,7 +155,7 @@ def score(run):
         for control in ("demand12","page","hardened"):
             values=defaultdict(list)
             blocks=[]
-            for block in range(951,961):
+            for block in [971] if design.get("supplemental_block")==971 else range(951,961):
                 arms={r["policy"]:r for r in rows if r["block"]==block and r["regime"]==regime}
                 if "adaptive" not in arms or control not in arms:
                     continue
@@ -153,7 +170,16 @@ def score(run):
                 if b["winner_disk_read_bytes"]:
                     values["winner_read_saving_pct"].append(100*(1-a["winner_disk_read_bytes"]/b["winner_disk_read_bytes"]))
             contrasts[f"{regime}:adaptive-{control}"]={"blocks":blocks,**{k:paired(v) for k,v in values.items()}}
-    return dict(counted=not design["smoke"],calibration=calibration,scanner_calibration=cap,
+            if len(blocks)==10 and all(len(values[key])==10 for key in
+                                        ("deadline_pp","companion_gain_pct","winner_read_saving_pct")):
+                contrasts[f"{regime}:adaptive-{control}"]["criteria"]={
+                    key:dict(threshold=threshold,mean_meets=mean(values[key])>=threshold,
+                             pairs_meeting=sum(v>=threshold for v in values[key]))
+                    for key,threshold in (("deadline_pp",-2),("companion_gain_pct",5),
+                                          ("winner_read_saving_pct",20))}
+
+    return dict(counted=not design["smoke"] and not design.get("supplemental_block"),
+                supplemental_block=design.get("supplemental_block"),calibration=calibration,scanner_calibration=cap,
                 episodes=rows,missing=pending,failed=errors,contrasts=contrasts)
 
 

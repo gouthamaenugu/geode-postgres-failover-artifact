@@ -1,4 +1,58 @@
 {
+  "adaptive": {
+    "bytes": 227767406,
+    "commands": [
+      [
+        "run/frozen-source/src/score_adaptive.py",
+        "run",
+        "replay.json"
+      ]
+    ],
+    "file": "adaptive-three-host-review.tar.gz",
+    "parts": [
+      {
+        "bytes": 79691776,
+        "file": "adaptive-three-host-review.tar.gz.part001",
+        "sha256": "c6a11e35f2a79b8f4b2e32b8a2f6165d80d112fe1917290c12b0a000639e3cfc"
+      },
+      {
+        "bytes": 79691776,
+        "file": "adaptive-three-host-review.tar.gz.part002",
+        "sha256": "4f226e371f14ea44ca8cc03e018e05fe78f36e570fc73d32c624d74eaa58c57a"
+      },
+      {
+        "bytes": 68383854,
+        "file": "adaptive-three-host-review.tar.gz.part003",
+        "sha256": "fc258f80f13d2b3a4b7d2959d86bb315e7c36147288b372f5bddcbed5eb8eefb"
+      }
+    ],
+    "sha256": "aca45bf4b5ecad19224f69e294b2040b1555fade538ac0365e8553f829981c3f",
+    "working_dir": "adaptive-review"
+  },
+  "adaptive-971": {
+    "bytes": 5641286,
+    "commands": [
+      [
+        "run/frozen-source/src/score_adaptive.py",
+        "run",
+        "replay.json"
+      ]
+    ],
+    "file": "adaptive-cold-971-review.tar.gz",
+    "sha256": "4f8d0fa88c264f66f0a91423f0fda9d19c73dcb1e0266e84d9a45ccc88942877",
+    "working_dir": "adaptive-review"
+  },
+  "controlled-service": {
+    "bytes": 58943889,
+    "commands": [
+      [
+        "replay.py"
+      ]
+    ],
+    "file": "controlled-span-service-review.tar.gz",
+    "sha256": "9174caedbc956fba4b872f1cbd35015c2f8ad9438143e2bacdb3ec405a85ece6",
+    "working_dir": "controlled-span-review"
+  },
   "distributed": {
     "bytes": 13403666,
     "commands": [
@@ -21,6 +75,19 @@
     "sha256": "6697580c5e7175d4c16ff7170616fc120886a9cf337a6009fcae08f2a0d9c92a",
     "working_dir": "."
   },
+  "fence": {
+    "bytes": 368640,
+    "commands": [
+      [
+        "scripts/verify_fence_contention.py",
+        "contention",
+        "lock-loss"
+      ]
+    ],
+    "file": "fence-contention-review.tar",
+    "sha256": "979de0657218b4857d410b53294780aad0636edec625a09d8702125e789614e8",
+    "working_dir": "."
+  },
   "history": {
     "bytes": 432088,
     "commands": [
@@ -36,6 +103,20 @@
     "file": "managed-history-public-v1.tar.gz",
     "sha256": "ebdfcd34e89355e9dd8ae8fbe368ac9a6243bcace47ef95659c0d8dc51b36931",
     "working_dir": "managed-history"
+  },
+  "intermediate": {
+    "bytes": 13423123,
+    "commands": [
+      [
+        "verify.py",
+        "run",
+        "--output",
+        "replay.json"
+      ]
+    ],
+    "file": "intermediate-rate-common-cap-review.tar.gz",
+    "sha256": "67325aa00c1bd095bd123a6a8a11c4bc1975be6b69f78ff743aa661d9426fe2f",
+    "working_dir": "intermediate-review"
   },
   "operating": {
     "bytes": 42988425,
@@ -98,5 +179,27 @@
     "file": "cap-sensitivity-public-v1.tar.gz",
     "sha256": "de5f188b63ad9abc96613d74e1003512ee2c93c773e8aa8b832e153104898c4a",
     "working_dir": "cap-sensitivity-review"
+  },
+  "write-window": {
+    "bytes": 36829898,
+    "commands": [
+      [
+        "replay.py"
+      ]
+    ],
+    "file": "write-window-real-commit-review.tar.gz",
+    "sha256": "177a30eea616ddc086842497456c865e9d80e157ebfd240f09cade56c9b12735",
+    "working_dir": "write-window-review"
+  },
+  "write-window-sql4": {
+    "bytes": 1507665,
+    "commands": [
+      [
+        "replay.py"
+      ]
+    ],
+    "file": "write-window-sql-four-second-review.tar.gz",
+    "sha256": "7010578f4538184aca6dc0672feed3ae398ca6f9eee5a383cc25104f52cd86e7",
+    "working_dir": "write-window-review"
   }
 }

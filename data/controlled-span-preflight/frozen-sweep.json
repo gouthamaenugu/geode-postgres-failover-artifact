@@ -1,0 +1,10 @@
+{
+  "src/controlled_span.py": "c14f5b4a3bab290184a0cc5140a074f1aff545fd9a94fdba177d903acb46fc93",
+  "span-campaign/audit.py": "f4818a0702fc9801e19f08b693389ccd92d84efe36482ad9cdd22c5e691b5899",
+  "span-campaign/campaign.py": "226109c0f44ffe76799d351c5beec524e2e2202a0431b8cde83539f3bcd893d0",
+  "span-campaign/prepare_trial.py": "4f7b6d8c78336f2f65edc340202797abe589d6fc77569df8d01f9eed7a5753e9",
+  "span-campaign/span_residency.py": "e594671843d2d199b35289448da272b410e7a9118e365586ffa29efd76bcbe70",
+  "span-campaign/run.sh": "71043536aec0d0104d95a8a8f155107872dfc5d75474b0c9b68dc1177fc2e95f",
+  "span-campaign/stage.sh": "3dd4d23a8f6f5f0fdae6294105cb73fcb00ed6462bdd36e715a42fe836a3f716",
+  "span-campaign/PROTOCOL.md": "4706775b3d5713677596b9bce530e3f52a2283ed2d3a05cafc7609e3cadc7733"
+}

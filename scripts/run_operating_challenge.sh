@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 [[ "$(uname -s)" == Linux ]]
 mode="${1:?choose --smoke, --counted, or --adaptive-smoke}"
-[[ "$mode" == --smoke || "$mode" == --counted || "$mode" == --adaptive-smoke || "$mode" == --adaptive-counted ]]
+[[ "$mode" == --smoke || "$mode" == --counted || "$mode" == --adaptive-smoke || "$mode" == --adaptive-counted || "$mode" == --adaptive-supplement ]]
 delegation=()
 if [[ "$mode" == --adaptive-* ]]; then delegation=(-p Delegate=yes); fi
 unit="geode-distributed-operating-$(date -u +%Y%m%d%H%M%S)-$$"
