@@ -1,0 +1,51 @@
+{
+  "cut": 52958072,
+  "external_chunk_rows": 35,
+  "floor_after": 52839576,
+  "floor_before": 50335520,
+  "max_span_bytes": 1048576,
+  "new_span": 118496,
+  "old_span": 2622552,
+  "outcomes": {
+    "1": {
+      "certified": false,
+      "lower": 50335520,
+      "oracle_hash": "06ada70fe7481c00848978963abcaa05cf6c3c4bcc507bdca4dcd39401a9b53b",
+      "raw_xmax": 0
+    },
+    "2": {
+      "certified": true,
+      "lower": 52839576,
+      "oracle_hash": "58adb55967dfd6713c1c2ef74e1ed54d942830e53e6da132624e2d25b8a39060",
+      "raw_xmax": 0
+    },
+    "3": {
+      "certified": false,
+      "lower": 52839576,
+      "oracle_hash": "bd1fa7207f8ec0a6178aa4d64a80f9ad73141cc66c18c080a8c92b55fdd460a9",
+      "raw_xmax": 0
+    },
+    "4": {
+      "certified": false,
+      "lower": 52839576,
+      "oracle_hash": null,
+      "raw_xmax": 0
+    },
+    "5": {
+      "certified": false,
+      "lower": 52839576,
+      "oracle_hash": "76b6a71f4e1251967e5306f30ca7fc10ea180a6fa68fe4571ea00447cd578fc8",
+      "raw_xmax": 0
+    }
+  },
+  "promotion": {
+    "ancestor_end": 52958072,
+    "fork_lsn": 52958072,
+    "history": "1\t0/3281378\tno recovery target specified\n",
+    "origin_tli": 1,
+    "replay_end": 52958072,
+    "target_tli": 2
+  },
+  "receipt_value_bytes": 12000,
+  "route": "full-wal"
+}

@@ -1,0 +1,7 @@
+/release-assets/
+/.venv/
+/.tools/
+/results/
+/build/
+__pycache__/
+*.pyc

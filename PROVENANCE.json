@@ -1,0 +1,628 @@
+{
+  "historical": {
+    "distributed": {
+      "description": "Addresses in recorded endpoints and source defaults mapped consistently to TEST-NET-1. Affected release-local content hashes regenerated.",
+      "input_name": "distributed-linux-review.tar.gz",
+      "input_sha256": "0ad06ca345e44436f4e84f2e55e1e304d49cdd3af504b642073a8f6910f661fb",
+      "members": {
+        "distributed-linux-review/SHA256SUMS": {
+          "original_sha256": "98cf1f0e31ac31cb7047abc2dfcc284dc38983d180f530a73bc4c86b4488472f",
+          "published_sha256": "1455629e9790caea71e0b5e06bc20fb8a29da8d9b5b9cd76f8698ed94c4c74e5",
+          "reason": "updated content hash reference"
+        },
+        "distributed-linux-review/run/921-demand/topology.json": {
+          "original_sha256": "8ee58153071d010912ffeb8926c1dff67dc2a528068b80de57f010f57dc06f6b",
+          "published_sha256": "3472076e41f13f3e13dcfea60e9b8d0188d5dc0a1c604242a5b761744b675a3d",
+          "reason": "address normalization"
+        },
+        "distributed-linux-review/run/921-hybrid/topology.json": {
+          "original_sha256": "f6f3248de83929ef774612a3ff14e37df04b45f50e54bea22a383f0687950537",
+          "published_sha256": "50ce2bd407b56b571df35465b57f39a462d1bee046ae57a21a401a2ab792afc0",
+          "reason": "address normalization"
+        },
+        "distributed-linux-review/run/922-demand/topology.json": {
+          "original_sha256": "d522a884c451d951ba88b5c3f685e85f44ac99d60c9031397ce38c3aefc894cc",
+          "published_sha256": "9ba475c2b89ee25416d3b3028efe9c47711eda1b673dd52bcc408c1175dc3e5b",
+          "reason": "address normalization"
+        },
+        "distributed-linux-review/run/922-hybrid/topology.json": {
+          "original_sha256": "fa18b0da0ce6102e53c0b9e8567db74b4932bd4a20066c2c7be3744a2a154615",
+          "published_sha256": "1336a482b664b4c75e9bde58741e0fb220269a303734fbf67de6bc3b36b903c2",
+          "reason": "address normalization"
+        },
+        "distributed-linux-review/run/923-demand/topology.json": {
+          "original_sha256": "06dbdac6382548635e6cef86ed95de82dfc883cc893b512a936eef2d9870e5f3",
+          "published_sha256": "e8f7a0bce025b435d9721912410b4993799ed10ed8d08e64a06fd26d20664673",
+          "reason": "address normalization"
+        },
+        "distributed-linux-review/run/923-hybrid/topology.json": {
+          "original_sha256": "6482d0d0f2f6b146a014d8ba7067cd376ca29cc90f65b218eaeaa1f969164891",
+          "published_sha256": "81f5641549f0d1da7f9464406092870cdc60b70200ffa56bfd06a208377f26ae",
+          "reason": "address normalization"
+        },
+        "distributed-linux-review/run/924-demand/topology.json": {
+          "original_sha256": "b17373b4bb33a76f7da6f26da2b14117f5e51cfa9c11b0b80ca7447067cb7a3f",
+          "published_sha256": "52cd5c654c9f0d7fea10db1a736399c2474af9f141e3d633cce8c700918fa2cd",
+          "reason": "address normalization"
+        },
+        "distributed-linux-review/run/924-hybrid/topology.json": {
+          "original_sha256": "32cc92b8c158f7257b00d479ef78d7375696bc588441e60c9f148ce48029bc1c",
+          "published_sha256": "4e3e9398f8cc68dd0cd63de18a7890220f977cc468f9ee385d65176a8801c4f4",
+          "reason": "address normalization"
+        },
+        "distributed-linux-review/run/925-demand/topology.json": {
+          "original_sha256": "c1960440319593ae2d7bf2ef5574823e88236a93d7d0d7b0346391b4c2ed507e",
+          "published_sha256": "8e787cd15c35bc0c4d81badd45b3ddb90400eb982bc2add054631cd4a7e8c6b4",
+          "reason": "address normalization"
+        },
+        "distributed-linux-review/run/925-hybrid/topology.json": {
+          "original_sha256": "c5b62ab9dfd3f0ee3bc72a97b06eead2e025e6a476e895befdc8e032127479ba",
+          "published_sha256": "6a97e5e3687e8f72b7a59884a41108b8fa990c88444a3bc519fdaabe6b0b6b0e",
+          "reason": "address normalization"
+        },
+        "distributed-linux-review/run/926-demand/topology.json": {
+          "original_sha256": "0e8e8ec88c0afee5cc2b3b85c15bb8424b73b4ac0a5d72f45a9aea0c509e8d2e",
+          "published_sha256": "7494bf3de7fcc35944f898495f96efbda56df581ea556a8a5676a6f63c150cf7",
+          "reason": "address normalization"
+        },
+        "distributed-linux-review/run/926-hybrid/topology.json": {
+          "original_sha256": "97ea869ac252a01c353f0c7288fbc1a441cf7e14f5e8398e5e19b219476079fb",
+          "published_sha256": "c77aac597f5d4477944d744aad94feb399f76269ff815a29641b05b626a32eaa",
+          "reason": "address normalization"
+        },
+        "distributed-linux-review/run/frozen-source/src/distributed_trial.py": {
+          "original_sha256": "1a1406d19f23d09e7183c67d19e8af513a3eff94cef0725bb850d53d1c01db5e",
+          "published_sha256": "d669db7604d3b329ee17840d628f4e2abec809b169086ac1662d1443ca8f2328",
+          "reason": "address normalization"
+        },
+        "distributed-linux-review/run/protocol.json": {
+          "original_sha256": "bc5753b346d64f1ab81c232a40d5956a56264db64b9b1ab1a30848ffa066e02a",
+          "published_sha256": "c704de7095268911c82565dbd79c762eb81c0f51e15cb2533a6c5d5a654ceb87",
+          "reason": "address normalization"
+        }
+      },
+      "public_sha256": "c21182f938da0cbf6efdab0d58ec76be5f9ce2db9bddb6ef154df470dc932eea"
+    },
+    "operating": {
+      "description": "Addresses in recorded endpoints and source defaults mapped consistently to TEST-NET-1. Affected release-local content hashes regenerated.",
+      "input_name": "operating-challenge-review.tar.gz",
+      "input_sha256": "e52c6b36a39aaf614969558ebeff1e6dd6e8b18bc06f4c503adbfa22f4cef966",
+      "members": {
+        "operating-challenge-review/SHA256SUMS": {
+          "original_sha256": "5be66fd59aadb6f285784f34fd5e8cc9aa8953607c676d05bbe05b0b7900923f",
+          "published_sha256": "c6588f9912d93838441682fba5a0e1d6a3ce0a3a4d40d6909d53f17fad8a106c",
+          "reason": "updated content hash reference"
+        },
+        "operating-challenge-review/run/cold-high/931-demand12/topology.json": {
+          "original_sha256": "1f85099281c5b88bdc0b935634bbd687af6530ca43698a64efb14d837b298e45",
+          "published_sha256": "699b2c8b8ebe0dc64532c2f876d7db6c7785dba473779b925cd08f9e937c3fa5",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/931-demand4/topology.json": {
+          "original_sha256": "0cc4fa94b4a348501b0fada02ff15e02eb55124f4f939edb6f8a3df9979e4c64",
+          "published_sha256": "84e32d36332ecc0d2b38d30d3647c12e2991c1a39e71cacd949a3410f33fe2ed",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/931-hardened/topology.json": {
+          "original_sha256": "5246891232b1a4d486af2cfbbbbc750ca3b8ef1e7282a669d88f38c1968775b7",
+          "published_sha256": "e62325b2d85d84acfb068c8eb8613a374e5555c42529fcf6fe9ed8bfe40f5f3d",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/931-page/page.json": {
+          "original_sha256": "d6ae323a4c956e1c5af20da8c789d528e382545bb86f4d0789ebe1e452d8513b",
+          "published_sha256": "c43d397b7feeaf2b51ad93b7270e28fffa89509c14981ecc1b2635035218bfa3",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/931-page/topology.json": {
+          "original_sha256": "473146a0cb9d951bc3c2015334ece305e64a4fa5f9e5d39f450fcab64a712c30",
+          "published_sha256": "20608ea64d769f5c492615188d12850761ea3f8eae3618607981fccdd9e07674",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/932-demand12/topology.json": {
+          "original_sha256": "dd9864b4e52057e5b485f2cd1839d1a66ee5f012df33ac616a991c1a648532e7",
+          "published_sha256": "f90eaef777f920b738b88ffff16469e33d20680aabcef5c1fd9443cbbe8fd648",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/932-demand4/topology.json": {
+          "original_sha256": "fee578c3ca146f023589af465f9f48c9850b5fe2a15ff9f54f9d26a069d76732",
+          "published_sha256": "1bc6e3e385938d1878b407d733044464bb178f6a87742e95ae61b51aec8ba20f",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/932-hardened/topology.json": {
+          "original_sha256": "f44e34b8b184754c96cd09c283b342e2d9bb1d1db2755fa719a4a11ac9eb8585",
+          "published_sha256": "79aad7473aa723a99963a57b175ba0b4c9f03e44e94385ae9ffd95abe532af60",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/932-page/page.json": {
+          "original_sha256": "ce5609634c5dca0635b515b86a6f8181068a26791bf54ecd22eeda5f431ede80",
+          "published_sha256": "5f8f679b08be6b881f87db891939154f6a4abeea91350bf71c8a34e8a44cee42",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/932-page/topology.json": {
+          "original_sha256": "4008f62d475007c889a233a337332d8d21ea6fe00cbd8e51ff8d26324c41f51c",
+          "published_sha256": "9eb9e875a5df5fef654ff84eedc63b17ef42db46043fc3fe8d35cd3b19f8f446",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/933-demand12/topology.json": {
+          "original_sha256": "8c2118f0a5d5336ffdad6b64bcbaeddef5181aee96e6f4e786ff877ae42fb191",
+          "published_sha256": "b478d00d29a8ad6cddf978e7ba685c4e8facd658b606ac98d3a8fca9cce71c9e",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/933-demand4/topology.json": {
+          "original_sha256": "255c992239c47a0246b3d38bd0ac980ce71e523fba3b4e18a16e761fa54d2398",
+          "published_sha256": "20d917d947284b0fa2ab4108177ff34be6d7a3fbf3d9353a057891431073b480",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/933-hardened/topology.json": {
+          "original_sha256": "e600aa6de789efc8ce2c84f87589bf38fb5c077aafa55b8ba7129c30cbdd2e69",
+          "published_sha256": "ce0e6d611a31dcf22e727b2a7f8353de14e18be85bf932f8c7c868eaeff06e38",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/933-page/page.json": {
+          "original_sha256": "7fa60f011ddcee5dbaf8d1f906ac52db5d18b9eceee42e34bf99fd3ec940d2f1",
+          "published_sha256": "fbbe844b4c8cd30f957f8b25d1321ec17148a1a74fce8471b41182b9770722b9",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/933-page/topology.json": {
+          "original_sha256": "b7ca2b09e5e7558ab0e001698c4e062acf37d2f1a92e4bac5559a4ea93cb28ae",
+          "published_sha256": "1be325de975014b305b75ff70f88180a9167d7c5b34cad7d4ee080c8525da606",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/934-demand12/topology.json": {
+          "original_sha256": "a5f1d2b6cdc6f2578f3fca5b2a1842d42ba7ec066f9f6d48e49def651143a653",
+          "published_sha256": "e265588291ee9236144064fdc135ec5704bd5d69ff7a52408d05f716e06a1b9a",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/934-demand4/topology.json": {
+          "original_sha256": "7327a3fa295385e76df67c1df35f13a52881a9166cf5c3835a5b77c2a191d236",
+          "published_sha256": "7a6a8e7bc9fb7e18a156cb25673af2dbd01087d319bba72c5db93af17b655e6c",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/934-hardened/topology.json": {
+          "original_sha256": "d569392d159703f647811a162378b87a3ee3b79a64ed83d271f11629936fd304",
+          "published_sha256": "28e93ef385c0b527a51d00998af5a436a3d564c8cb40f1980ba190e1e6e3bdaf",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/934-page/page.json": {
+          "original_sha256": "73af901c4a67ffb75888dfc66a66c7674b28f222a7f83d1d7a8fec56c43f839d",
+          "published_sha256": "24a884388293d8aefad550fe5897cac7d47582560de38b6c3789d1e4634b3224",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-high/934-page/topology.json": {
+          "original_sha256": "e0707d56c3dc0db414dbc3c67506ed83451904c671d8feff7b63b644360dac0b",
+          "published_sha256": "80b14365094179ecb4e7a245e39deda3dfeedbc223ca287c100e719c8d7a724c",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/931-demand12/topology.json": {
+          "original_sha256": "074efe7592b9b8e3c50d84c2f37e1305e6e5765d588bfcda88167927082c9f41",
+          "published_sha256": "e03636e5dfe32eddcec2d721a1f0d0b323c2d9f9da4daf04d87eeb5978474866",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/931-demand4/topology.json": {
+          "original_sha256": "8a2da7781cf06b1f2fb8ac96c0090d83e2a193b1a148193a069b4e510fc8728d",
+          "published_sha256": "aacdb7e58890ee0975d8653327ed7c47553cfc89dd9cfd328b1b8a69cccaccfb",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/931-hardened/topology.json": {
+          "original_sha256": "5b92f382b03c650209b97e79a3bd88b75b2e549d270ca2c92027c87f7f5d2872",
+          "published_sha256": "20c253e98d5bfc3f4b94d462d9f711d54f2738b2e0e519e497c8f290f27846bf",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/931-page/page.json": {
+          "original_sha256": "72bb2fbdf2dfa6cef674bb2b6e5c52bc020fd0839d9fa9d300bd6f06988b5c26",
+          "published_sha256": "6a7d31e31d91da7515f06de5861136e6f1bb789ca13eaa435da5f6102dc2de7a",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/931-page/topology.json": {
+          "original_sha256": "44b37b55596ce53adcba0c6c8e220a629d5c8a5a00e5a2f406c42461c584a7b9",
+          "published_sha256": "04ea8f083b56373783479f7ed6b1d54b02a6e8573e0252c1e51323058d440e89",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/932-demand12/topology.json": {
+          "original_sha256": "8592299c5c81d2368b960bb729341e4e633da09c564bb6627bd818de8ed317a9",
+          "published_sha256": "ae1027205a197e248e148774b4429b8dc5fb45ea4abefec1133618342e0a2957",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/932-demand4/topology.json": {
+          "original_sha256": "619be686db8545faf1a13fd1f5a5c9681676daf03a0eaca7f2dd0c4f483da006",
+          "published_sha256": "c4f3d08e5fb006266067b572922703d12a4b0e4fc635e4a27f64feefd7677ca1",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/932-hardened/topology.json": {
+          "original_sha256": "5338d1ad1348aebda303c54942437bfd04969588ecd45c557b3105b6d945dadc",
+          "published_sha256": "55ceb3b9773bb979b21fb47b4736efd17f28e7d065b95176672e8c7e09aaea04",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/932-page/page.json": {
+          "original_sha256": "19b8454642386e76dc585b03cecb909dfc44c215de341370cd3861fd9e71e775",
+          "published_sha256": "511d1514bbdea37458a64855902a58be059a3e5fd174da7def68431d5c94c714",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/932-page/topology.json": {
+          "original_sha256": "8eaafe17e952a05746d069ebd324a60d2bfd8e3f44fac4fd249b1d3cc79ef213",
+          "published_sha256": "ab1632a86abec97c2441d630ca3178ad4406fcb7e327a022b07ac564212108ed",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/933-demand12/topology.json": {
+          "original_sha256": "d10e6560856dae86d44c1a62500b609a29df76c211375e714a1aeb3a4e25ee05",
+          "published_sha256": "b1eff004258921c9eba354a65aa85dfcedd107737d07f674573f64deecbe3330",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/933-demand4/topology.json": {
+          "original_sha256": "8572f797a8b4da8c74a89ab9d179d2a4a76150855884ea2938bb9c68fa613fcd",
+          "published_sha256": "5333eabc02cd389ef7b4331199958e5b0b0ab1a0edf4e50cbdc7592d20af18d8",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/933-hardened/topology.json": {
+          "original_sha256": "1a83e20889895854fff125f412218638befd880bcd1752445e97e57d233a586b",
+          "published_sha256": "fe1403d5ec9e2f63d413d1d064e32bd95d1017cd36dfefd330b072ac818637d9",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/933-page/page.json": {
+          "original_sha256": "af8f37ed440a926e0a6500891d34a3bc5498fadb964bb928e6f18dd8e6181269",
+          "published_sha256": "806dab8c1a219bc6b1be0005e6a66e142ac0ac774b1b0202526be215514b044c",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/933-page/topology.json": {
+          "original_sha256": "88221442d88db126a636fd6e897d65a059876988d8e6006f2ad772a82aafb118",
+          "published_sha256": "073c8285c6be65ae9641c9c87b5d43301963d9f2a1db4330293eae1d2b6902a2",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/934-demand12/topology.json": {
+          "original_sha256": "80bd41e3fc12ab9185c2b7fb7d0762d05cc9cc1185ddd339b130e476a10836af",
+          "published_sha256": "1a9596e0b62fb70c71150c50566c911821a02d2907cb66457cf093de74d3ceb2",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/934-demand4/topology.json": {
+          "original_sha256": "47bd19600c790a15bd3a2556733883176f3e9690ad5e4cd5cf3bcd31088324db",
+          "published_sha256": "929ff8893823a31d5da646830d80a3c1328f2203904c55bc0bdf328a00499ab9",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/934-hardened/topology.json": {
+          "original_sha256": "aaefeddc5ad0e677b944dcaf57397ae2febdb1701d081462ca0cb74659051294",
+          "published_sha256": "21b248509c01d2d5280b5656cfcacc0fda280f769b747c86acef9253376b8e51",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/934-page/page.json": {
+          "original_sha256": "7602d6383d95b42a88b33c8aaa5a1c695c8ad2ea91a9746cc19cae261abd043f",
+          "published_sha256": "cd359e006e435e81f860e0b2807a22406937400dd6c2d66652c008742808ff67",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/cold-spare/934-page/topology.json": {
+          "original_sha256": "e91db72914d14a0878624fe466e6d9fe5881bde3aec96bea632812e48f9c56cf",
+          "published_sha256": "5fe75533750e22356a9d80c31a8cc552e62c620433c9e7d82045763c4bbb5a1e",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/frozen-source/baseline-source-digests.json": {
+          "original_sha256": "fb417b4933101c4f825a4268dd19329d95745a1c89fa1ab8b9fc30991974dfc6",
+          "published_sha256": "2727457669ffb16cde2a0cffae83e1550209740737b83fe67ae61b78fbd2b91f",
+          "reason": "updated content hash reference"
+        },
+        "operating-challenge-review/run/frozen-source/challenge-base-digests.json": {
+          "original_sha256": "1b227107f67233f6193c541f938ceff3eb827495ac9f4e9bbf9017fb97677628",
+          "published_sha256": "96d763a21cedef926897228d65cdb36fe22ba3b19667106d7e429db9f5ad9a6c",
+          "reason": "updated content hash reference"
+        },
+        "operating-challenge-review/run/frozen-source/src/cap_sensitivity.py": {
+          "original_sha256": "f08e2939241f675dc9b7e9643fda58ad13a5108d221639eeb7b94e9314bef879",
+          "published_sha256": "52d44565f9afa766633722c3cb45d2c0376c511de9b125a3f2837b5d47f5822b",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/frozen-source/src/distributed_trial.py": {
+          "original_sha256": "1a1406d19f23d09e7183c67d19e8af513a3eff94cef0725bb850d53d1c01db5e",
+          "published_sha256": "d669db7604d3b329ee17840d628f4e2abec809b169086ac1662d1443ca8f2328",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/frozen-source/src/operating_challenge.py": {
+          "original_sha256": "e360fa538ce6ab3bc6eb06b1ec9fbae8c137f77bd4219033c1300e1cd942fc07",
+          "published_sha256": "b9d7559d33a305aa0da36206c1c9c1e8cf963d5a78eddbf7e9d7d1ca20ca2dc7",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/frozen-source/src/score_operating.py": {
+          "original_sha256": "8b4e4f1e34563b9dbf8fcc7d3678648ae240565887c643145ba58ef5734f38ea",
+          "published_sha256": "295f370453efbb15b6b057db3f6643aca7fb0caac151379d7aebf743d5f38124",
+          "reason": "updated content hash reference"
+        },
+        "operating-challenge-review/run/frozen-source/src/score_sensitivity.py": {
+          "original_sha256": "222b6e25dde629bbd520d79938dfa38769a14d2e56339c98170c76e3d3ef9f6a",
+          "published_sha256": "695d5ac0d416c5ccf08842bff4ad83e9fb0f06105a9869e40fcea938280f835e",
+          "reason": "updated content hash reference"
+        },
+        "operating-challenge-review/run/protocol.json": {
+          "original_sha256": "817cc15cdacf897e609d2a51c6b17b9ff3e243f9addc80113fade45f5e753212",
+          "published_sha256": "96a7b72ba92613de9dabaecf99f44d67fdaa8cfd27084eb975b8c2ab78708272",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/931-demand12/topology.json": {
+          "original_sha256": "a08e66537ef19d6156219961e361977e1227c19f1df14173cbd5cb6ac9d32672",
+          "published_sha256": "80308e3d80b7608f40b343868676a13ac58ade08170b7c7e66826186332d0929",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/931-hardened/topology.json": {
+          "original_sha256": "ab49c32e135d5b15034f9ebfaed167010fc7835b03fcf494df8515c0deff3917",
+          "published_sha256": "f009c18e2382939b51b88728478d98b1646ac121f7eb03161a9b361dc9d16aa8",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/931-page/page.json": {
+          "original_sha256": "80563efb5c01cfef87595c138eade667f2e32bd56787a8a42670eab0d51bb4e5",
+          "published_sha256": "6cc017dadc4e9d16456008d9575ae30e172050156b9cfaf7a820788ebfb01b71",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/931-page/topology.json": {
+          "original_sha256": "054f8a65b4729c0e1e20a73d21e5338442803899409d238f1775ea895bca399b",
+          "published_sha256": "8ce1701306b5f09de6a7e1e963b9d48dce2f9f9d8babea32cbf8aa4f15aede79",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/931-trusted/topology.json": {
+          "original_sha256": "c6d31f3ee6e211ffcba94853cf7fe7caa27bdc1267d74bd104c5971184bc72cf",
+          "published_sha256": "0bbe2ddaadb23c04341ab1c2fcec7abab61ab999d6a892b13afcdc2f18174257",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/932-demand12/topology.json": {
+          "original_sha256": "7eb457b5641074800597aaaa26707daff8cbc7243a6dea1b5efefb95e3898ba2",
+          "published_sha256": "bf6acbb5b9a4c77b816b5735a6632ad69176b2ff2ac2bac156a2455dc6595eec",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/932-hardened/topology.json": {
+          "original_sha256": "dfe62311ee89b8fba97fc4aae06d13b391b6b096941a34654b5eff507d822834",
+          "published_sha256": "55c4a80886d64dbf4869ea0aac0b88a282b792c2f8f81b89bd1ace9bb3ddeadb",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/932-page/page.json": {
+          "original_sha256": "b11f5ae1e3ecc56479c8d11448fecf00f6d43810b70a29cc19084dacc52a06e2",
+          "published_sha256": "4e13a6c9c177547ff896c52facb1ada0fb31a76496e2d6d57f9319d674d34d53",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/932-page/topology.json": {
+          "original_sha256": "835ee039854205c4dc0caa076e440f21bde1fd98469eefbd504822c74537e96b",
+          "published_sha256": "f7c5c63f29582268a924fee715afb9bd933a414483afcf0a767edba242d006fb",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/932-trusted/topology.json": {
+          "original_sha256": "64dc54d12efaf45f8759ee312ed7ccb0389a88d6858f208e02401d47f5b9b927",
+          "published_sha256": "25df245500697b15dcde4a823280ec5a524589fa4b614cb5dbf6c264f5473bcd",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/933-demand12/topology.json": {
+          "original_sha256": "df566f0f70aa4b85a88703468a92934fce2f7f556fa51723ba16a4ba3e16a77e",
+          "published_sha256": "489f70c81311afb7eb7ece61ef64ed59eddde868606b0473a6db807e4443351c",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/933-hardened/topology.json": {
+          "original_sha256": "7d1cdb543848855d0114a9d7fd9e222c80d22c47b3a9f9e4a26f29dd886b0113",
+          "published_sha256": "0f7e44b2469e1581b2ff5153f58c26e7bb277cf634a462b5c2724d19e9ac59ef",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/933-page/page.json": {
+          "original_sha256": "8154524e69b5bbc6f5a2253b01b588aa2d26f476dd9968850d750e78a0756613",
+          "published_sha256": "b3c71821e37adc50f64fe1d3c6eeda7a579e015358cb4cbf2eb8d262cb8f0713",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/933-page/topology.json": {
+          "original_sha256": "ed40094d9f95eb33e11dd2940d211286eae1ec189e92f5d3c8a8de299b278ec2",
+          "published_sha256": "425abaad0c2bb88dfa96d0f59b14c92d31dcd0acfe20f24e6215f494d2845fb7",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/933-trusted/topology.json": {
+          "original_sha256": "46f3db964098005cd443a2621418c79a28eb2feff225c3ce9cea38b2f61a921c",
+          "published_sha256": "2d018ff28e3f7b11755b3bb69b639760c2454589918e9ce8d0e966692506d0d9",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/934-demand12/topology.json": {
+          "original_sha256": "7d1b68b623ac3f0f1d91babaab8bb01c675b901c2e57ff908828b28bd5e0f2c5",
+          "published_sha256": "baf8a8495349d0b10cc2163a4a20d9db87f492ad1e79b5b64741132c05311eb6",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/934-hardened/topology.json": {
+          "original_sha256": "1f77b93b1cb19bd1acb840f7e436be04a575aece0ff1202acb6e7bea3a54bc37",
+          "published_sha256": "52003f3d79d98e1dd7488f5a192fb85bbca95d5582fca9461666c30f0cb3453d",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/934-page/page.json": {
+          "original_sha256": "ea344b19f6249c205d7b9d0ac8f96e446db763d109d07ac270d0212f9f3fcd44",
+          "published_sha256": "26f7d8479c75192bf5d63d52a14a3267b0d7b7309141bcba4e640647e4670111",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/934-page/topology.json": {
+          "original_sha256": "9612566056502052e3e853b52a2f5ac663361dde82787bfb75a86f2cc9bfaba9",
+          "published_sha256": "5e1aa64143eb3ff3bf15bfd0615a2cba917d774c472250dd4e42b7508b19304a",
+          "reason": "address normalization"
+        },
+        "operating-challenge-review/run/resident-high/934-trusted/topology.json": {
+          "original_sha256": "2e422900e8c0b2447f9022b2c8921f9c105f4b9b2f88dc3f0040ef23b6ac57b7",
+          "published_sha256": "72f0f18e17790d0bcdb335e42797fc515fd6a3c3bef9e417ad51ce8f85e1fb3c",
+          "reason": "address normalization"
+        }
+      },
+      "public_sha256": "0757c18086729bf470db5c3da7b41b3a7dd02a426427d10f219e260d4c10bb8c"
+    },
+    "sensitivity": {
+      "description": "Addresses in recorded endpoints and source defaults mapped consistently to TEST-NET-1. Affected release-local content hashes regenerated.",
+      "input_name": "cap-sensitivity-review.tar.gz",
+      "input_sha256": "961fa4775447c3e4d28e1df0ff2b33bd640cec0ece61c8ed5fc3bf3b3e51a441",
+      "members": {
+        "cap-sensitivity-review/SHA256SUMS": {
+          "original_sha256": "3bae3f3fb844b56558d9e58ecfca177a549095afec369e490b140add35eb9e47",
+          "published_sha256": "51c070f764a68478002616124b97640809bf6c7fbaa8e2821a899e58756240a2",
+          "reason": "updated content hash reference"
+        },
+        "cap-sensitivity-review/run/frozen-source/baseline-source-digests.json": {
+          "original_sha256": "fb417b4933101c4f825a4268dd19329d95745a1c89fa1ab8b9fc30991974dfc6",
+          "published_sha256": "2727457669ffb16cde2a0cffae83e1550209740737b83fe67ae61b78fbd2b91f",
+          "reason": "updated content hash reference"
+        },
+        "cap-sensitivity-review/run/frozen-source/src/cap_sensitivity.py": {
+          "original_sha256": "f08e2939241f675dc9b7e9643fda58ad13a5108d221639eeb7b94e9314bef879",
+          "published_sha256": "52d44565f9afa766633722c3cb45d2c0376c511de9b125a3f2837b5d47f5822b",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/frozen-source/src/distributed_trial.py": {
+          "original_sha256": "1a1406d19f23d09e7183c67d19e8af513a3eff94cef0725bb850d53d1c01db5e",
+          "published_sha256": "d669db7604d3b329ee17840d628f4e2abec809b169086ac1662d1443ca8f2328",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/frozen-source/src/score_sensitivity.py": {
+          "original_sha256": "222b6e25dde629bbd520d79938dfa38769a14d2e56339c98170c76e3d3ef9f6a",
+          "published_sha256": "695d5ac0d416c5ccf08842bff4ad83e9fb0f06105a9869e40fcea938280f835e",
+          "reason": "updated content hash reference"
+        },
+        "cap-sensitivity-review/run/high/921-demand/topology.json": {
+          "original_sha256": "53d3f20a08b02b0f21c28ec6ff9aec85636a6a2c7636eb67ef037deaa13f8faa",
+          "published_sha256": "e7c1f3628b114c105f259ecfd42465b156952043914b64860e067e13bb3a8c1e",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/high/921-hybrid/topology.json": {
+          "original_sha256": "825449fc06d4296bc0bef34bf6f7b640e4455793537c67439bab804535b81436",
+          "published_sha256": "b4adcc0524526e7c00db49d4800405fa147139efe054a22e1aa3a579324dce64",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/high/922-demand/topology.json": {
+          "original_sha256": "5bdcdda85818370b4f5ecdfc8f83b1b71be862355b8ab936779385e0f3501573",
+          "published_sha256": "99150e5e9933c026b06c1bbbd86194567edb40a2cd10080b188bde4d783f5e0c",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/high/922-hybrid/topology.json": {
+          "original_sha256": "b25d6077273960718a9bb072437696222dd374fe0d66d5095f32f16f93a92f2b",
+          "published_sha256": "d63490e05bc9137a40ee65d61e82ae9767f9a934874677531a631746232d52e6",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/high/923-demand/topology.json": {
+          "original_sha256": "13e78cca7dfffa7ccf1dcc7c476a809c77a1f3a2fa3432dab890eba52542ad4b",
+          "published_sha256": "4ee7a0a0a8609ddf3d86f47385002035d9f7de6114301f67288e112a1ba84b47",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/high/923-hybrid/topology.json": {
+          "original_sha256": "40704e384f4f2e1b5879bb78fdbcc38ce63782c329ef85d9505f1076e892d348",
+          "published_sha256": "dc2b32387fba618468705e54627dd3a9ac52f54fe9da4460d65b55ee09d4c7f1",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/high/924-demand/topology.json": {
+          "original_sha256": "f27e54f19ae6a6aecc8e00e27e09077c19dc877124c8ad970a1dbdfc78ff531b",
+          "published_sha256": "8a10901666fcd20680ff584fb3fe511b81fbc035a89fb7799a974467d6cf55be",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/high/924-hybrid/topology.json": {
+          "original_sha256": "329ff986e85b1c33b4f74df8f80874aee1945037f330664b93a51d2b57cf5625",
+          "published_sha256": "eb9f79c3578fd8d878dc4804584cdbb8d4266d77f3d61cf203e15b77f1675e1a",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/high/925-demand/topology.json": {
+          "original_sha256": "2592d9a6747fad2d439bcc4bdbc2a396c90c4f98cc1833f716fbd6e77a276978",
+          "published_sha256": "3fb6089b5d3b56570d7e677c579abf4ea13e6eb68f50a09fe0edd92ed0b7a658",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/high/925-hybrid/topology.json": {
+          "original_sha256": "24ce59057c63851821cf9f2f69075eddb8d1c7ea09bbccbd0a1dfec0ce448cf3",
+          "published_sha256": "cc62003b6514d857f439459193aff61975c5cb465efeb7214a4fa957c943b759",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/high/926-demand/topology.json": {
+          "original_sha256": "d07f995f8810199ff993e83e5537830337abb5c93cc41532ce1310851592c85c",
+          "published_sha256": "be29a0731d8629368b5a2d0c5b69760326c753babcbc9da56a5f14c616bc5ba3",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/high/926-hybrid/topology.json": {
+          "original_sha256": "e249f0c86e23bf940b779e30d7a27278c340e89d8509a6e0fc475ee69a735225",
+          "published_sha256": "ead0fb18baf9eaa72d0536f7d1b6226d5976572aadbd4e1e7aaabc4186901e81",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/low/921-demand/topology.json": {
+          "original_sha256": "29378a5d1fc428e9e8ba56211d06be73043ea27b2c42e0d1a0291cd68b39d8fe",
+          "published_sha256": "12ede40fa8e5dac51435fa6aa180678d9d7fd5ac42d02317cf2b56e16721b79b",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/low/921-hybrid/topology.json": {
+          "original_sha256": "d2d834048e99ebcc5994483b20d5d09dabb2cdfeb231753cd2a6df770f90b4eb",
+          "published_sha256": "0ff9f74cbb9d5054f10a76b4777d4c502fe96355d387a19605189aa31e4644be",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/low/922-demand/topology.json": {
+          "original_sha256": "3b2f8304008d03a3e18cd30c9827a46c66b5b8fa7a7e0a7bea03921b104e1b6d",
+          "published_sha256": "721cf034ec5e110092f4e24b5d1b223343949cbac4e9b063bdc81c4137e3865a",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/low/922-hybrid/topology.json": {
+          "original_sha256": "4ab51a571e718ad40d44dc2f3fd862ef848ecb7bcaf2266522b3a4324f1af1e2",
+          "published_sha256": "425c0b3c30bd8809b6c8f2d30f4f958684a7d2a54bc97a1385402eef0b9aef6d",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/low/923-demand/topology.json": {
+          "original_sha256": "93f5b310f61e359c42aeb76a6b7da5a1c72a6830bcb355940d5ed338e4b35ad3",
+          "published_sha256": "b5850c9190eae2a648c606c90e068592ab0b2b842afef56dcb8e7f167f52a43e",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/low/923-hybrid/topology.json": {
+          "original_sha256": "3bd6552ceaca2f5d0bafe336303878e08c8124e1cbd11211fb91df07d3dd4dcc",
+          "published_sha256": "51603d16f272bda0addb29d52b032aedcdbd993e2033c27fbbace44ed70f54e0",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/low/924-demand/topology.json": {
+          "original_sha256": "d67719e15a14e657a0e0772daea6817bd5ecf9d85244d702783dd3fed379a536",
+          "published_sha256": "1ae3b62a8c3f000cae5801c3e0e42b3eb8b11730762c6583eb8966e1183b0561",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/low/924-hybrid/topology.json": {
+          "original_sha256": "c00e0f7cf7b81df3034250ba42a0e56ed30638806bf60d22c93502e13f9c5612",
+          "published_sha256": "c0c2108c337f69c663f8f29570ab2bf49d9ace9b335a8f5d10b60bcd4828d8dd",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/low/925-demand/topology.json": {
+          "original_sha256": "2873536922c5cc01a3d83077afbf08b5c7b15513fe2b8b6fac50e5e20f75be8a",
+          "published_sha256": "537eee536fc03c2fbd89fa7a5cc749f3f14c41bd204760a4a51e47f1a869c148",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/low/925-hybrid/topology.json": {
+          "original_sha256": "a6fbd28f8aff081c4d35802814b4b3e6b25a9feff9437a04b8128369de4fffca",
+          "published_sha256": "452b41bcc55480dbe05e7d36d71b91973fe8f297b861ebf8df9df014874bc37a",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/low/926-demand/topology.json": {
+          "original_sha256": "703fca52ed1b7ac5e1708aa403d663c9c3c1fbbae68035b1ef31a54241724efb",
+          "published_sha256": "571822a8205a84f60e2a81754198f9634993f3c513b5b6c40bda2600db9f7e68",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/low/926-hybrid/topology.json": {
+          "original_sha256": "3ae441344f6bbf30ebb692a29975ff927a2a11fbad20441556fa3169b316a4b1",
+          "published_sha256": "5aa9d5e417b41ab426b398465b7f8bbb847ba3e5f8b6c3eebc6de24129eca929",
+          "reason": "address normalization"
+        },
+        "cap-sensitivity-review/run/protocol.json": {
+          "original_sha256": "4dac1702456d6665aa0d511e4a492dc3c7da8b503c9b404d205f2ff4f449633f",
+          "published_sha256": "8e0e607dd5671a324846925b39b7b757530a1ab68869574b582beaf7f34f7daa",
+          "reason": "address normalization"
+        }
+      },
+      "public_sha256": "de5f188b63ad9abc96613d74e1003512ee2c93c773e8aa8b832e153104898c4a"
+    }
+  },
+  "public_source_address_defaults": {
+    "baseline-source-digests.json": {
+      "original_sha256": "fb417b4933101c4f825a4268dd19329d95745a1c89fa1ab8b9fc30991974dfc6",
+      "public_sha256": "2727457669ffb16cde2a0cffae83e1550209740737b83fe67ae61b78fbd2b91f"
+    },
+    "challenge-base-digests.json": {
+      "original_sha256": "1b227107f67233f6193c541f938ceff3eb827495ac9f4e9bbf9017fb97677628",
+      "public_sha256": "96d763a21cedef926897228d65cdb36fe22ba3b19667106d7e429db9f5ad9a6c"
+    },
+    "src/cap_sensitivity.py": {
+      "original_sha256": "f08e2939241f675dc9b7e9643fda58ad13a5108d221639eeb7b94e9314bef879",
+      "public_sha256": "52d44565f9afa766633722c3cb45d2c0376c511de9b125a3f2837b5d47f5822b"
+    },
+    "src/distributed_trial.py": {
+      "original_sha256": "1a1406d19f23d09e7183c67d19e8af513a3eff94cef0725bb850d53d1c01db5e",
+      "public_sha256": "d669db7604d3b329ee17840d628f4e2abec809b169086ac1662d1443ca8f2328"
+    },
+    "src/operating_challenge.py": {
+      "original_sha256": "0170972e2bc34412eece8beb90faca1348a90e5306c94e4087ba7db449ca021b",
+      "public_sha256": "0ff29420c9efabbe1e94eec7690328a5c72ee970d4a693d24e4e2a34eb10be9e"
+    },
+    "src/score_operating.py": {
+      "original_sha256": "e3cc194662e38f798c129e3b0ff868cced3c1839f0f9901ba40c9e309c950be0",
+      "public_sha256": "49e354e128b45f7da1112913dcb7dbedfaedc0b3f4d77e85f8ef8f7bec24c1a4"
+    },
+    "src/score_sensitivity.py": {
+      "original_sha256": "222b6e25dde629bbd520d79938dfa38769a14d2e56339c98170c76e3d3ef9f6a",
+      "public_sha256": "695d5ac0d416c5ccf08842bff4ad83e9fb0f06105a9869e40fcea938280f835e"
+    }
+  }
+}

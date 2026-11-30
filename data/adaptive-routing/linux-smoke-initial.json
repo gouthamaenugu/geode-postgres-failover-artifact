@@ -1,0 +1,1134 @@
+{
+  "fixture": "disposable ordinary files, no PostgreSQL records or gateway traffic",
+  "kernel": "6.8.0-117-generic",
+  "limits": {
+    "sql_capacity_qps": 400,
+    "decode_Bps": 134217728,
+    "scanner_Bps": 1048576,
+    "max_span_B": 67108864,
+    "max_cold_B": 1048576,
+    "max_scan_s": 2.0,
+    "startup_s": 0.15,
+    "reserve_B": 262144
+  },
+  "observations": [
+    {
+      "temperature": "warm",
+      "size_MiB": 4,
+      "observation": {
+        "timeline": 1,
+        "start": 16777216,
+        "cut": 20971520,
+        "span_B": 4194304,
+        "cold_B": 0,
+        "segments": [
+          {
+            "name": "000000010000000000000001",
+            "low": 0,
+            "high": 4194304,
+            "pages": 1024,
+            "resident": 1024,
+            "dev": 64769,
+            "ino": 284242,
+            "mtime_ns": 1796055252043917929
+          }
+        ],
+        "page_B": 4096
+      },
+      "survey_ns": 776434,
+      "high": {
+        "route": "wal",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 5000,
+        "remaining_s": 8,
+        "observed_ns": 296523407477,
+        "survey": {
+          "timeline": 1,
+          "start": 16777216,
+          "cut": 20971520,
+          "span_B": 4194304,
+          "cold_B": 0,
+          "segments": [
+            {
+              "name": "000000010000000000000001",
+              "low": 0,
+              "high": 4194304,
+              "pages": 1024,
+              "resident": 1024,
+              "dev": 64769,
+              "ino": 284242,
+              "mtime_ns": 1796055252043917929
+            }
+          ],
+          "page_B": 4096
+        },
+        "predicted_scan_s": 0.43125,
+        "reason": "bounded scan fits",
+        "timeout_s": 2.0
+      },
+      "spare": {
+        "route": "sql",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 200,
+        "remaining_s": 8,
+        "observed_ns": 296524112371,
+        "reason": "forecast within SQL capacity"
+      }
+    },
+    {
+      "temperature": "warm",
+      "size_MiB": 16,
+      "observation": {
+        "timeline": 1,
+        "start": 16777216,
+        "cut": 33554432,
+        "span_B": 16777216,
+        "cold_B": 0,
+        "segments": [
+          {
+            "name": "000000010000000000000001",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284242,
+            "mtime_ns": 1796055252043917929
+          }
+        ],
+        "page_B": 4096
+      },
+      "survey_ns": 633105,
+      "high": {
+        "route": "wal",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 5000,
+        "remaining_s": 8,
+        "observed_ns": 296524760059,
+        "survey": {
+          "timeline": 1,
+          "start": 16777216,
+          "cut": 33554432,
+          "span_B": 16777216,
+          "cold_B": 0,
+          "segments": [
+            {
+              "name": "000000010000000000000001",
+              "low": 0,
+              "high": 16777216,
+              "pages": 4096,
+              "resident": 4096,
+              "dev": 64769,
+              "ino": 284242,
+              "mtime_ns": 1796055252043917929
+            }
+          ],
+          "page_B": 4096
+        },
+        "predicted_scan_s": 0.525,
+        "reason": "bounded scan fits",
+        "timeout_s": 2.0
+      },
+      "spare": {
+        "route": "sql",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 200,
+        "remaining_s": 8,
+        "observed_ns": 296525634905,
+        "reason": "forecast within SQL capacity"
+      }
+    },
+    {
+      "temperature": "warm",
+      "size_MiB": 32,
+      "observation": {
+        "timeline": 1,
+        "start": 16777216,
+        "cut": 50331648,
+        "span_B": 33554432,
+        "cold_B": 0,
+        "segments": [
+          {
+            "name": "000000010000000000000001",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284242,
+            "mtime_ns": 1796055252043917929
+          },
+          {
+            "name": "000000010000000000000002",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284243,
+            "mtime_ns": 1796055252118915501
+          }
+        ],
+        "page_B": 4096
+      },
+      "survey_ns": 1221210,
+      "high": {
+        "route": "wal",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 5000,
+        "remaining_s": 8,
+        "observed_ns": 296526867532,
+        "survey": {
+          "timeline": 1,
+          "start": 16777216,
+          "cut": 50331648,
+          "span_B": 33554432,
+          "cold_B": 0,
+          "segments": [
+            {
+              "name": "000000010000000000000001",
+              "low": 0,
+              "high": 16777216,
+              "pages": 4096,
+              "resident": 4096,
+              "dev": 64769,
+              "ino": 284242,
+              "mtime_ns": 1796055252043917929
+            },
+            {
+              "name": "000000010000000000000002",
+              "low": 0,
+              "high": 16777216,
+              "pages": 4096,
+              "resident": 4096,
+              "dev": 64769,
+              "ino": 284243,
+              "mtime_ns": 1796055252118915501
+            }
+          ],
+          "page_B": 4096
+        },
+        "predicted_scan_s": 0.65,
+        "reason": "bounded scan fits",
+        "timeout_s": 2.0
+      },
+      "spare": {
+        "route": "sql",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 200,
+        "remaining_s": 8,
+        "observed_ns": 296528376775,
+        "reason": "forecast within SQL capacity"
+      }
+    },
+    {
+      "temperature": "warm",
+      "size_MiB": 64,
+      "observation": {
+        "timeline": 1,
+        "start": 16777216,
+        "cut": 83886080,
+        "span_B": 67108864,
+        "cold_B": 0,
+        "segments": [
+          {
+            "name": "000000010000000000000001",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284242,
+            "mtime_ns": 1796055252043917929
+          },
+          {
+            "name": "000000010000000000000002",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284243,
+            "mtime_ns": 1796055252118915501
+          },
+          {
+            "name": "000000010000000000000003",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284244,
+            "mtime_ns": 1796055252130915112
+          },
+          {
+            "name": "000000010000000000000004",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284245,
+            "mtime_ns": 1796055252142914724
+          }
+        ],
+        "page_B": 4096
+      },
+      "survey_ns": 2555876,
+      "high": {
+        "route": "wal",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 5000,
+        "remaining_s": 8,
+        "observed_ns": 296530946150,
+        "survey": {
+          "timeline": 1,
+          "start": 16777216,
+          "cut": 83886080,
+          "span_B": 67108864,
+          "cold_B": 0,
+          "segments": [
+            {
+              "name": "000000010000000000000001",
+              "low": 0,
+              "high": 16777216,
+              "pages": 4096,
+              "resident": 4096,
+              "dev": 64769,
+              "ino": 284242,
+              "mtime_ns": 1796055252043917929
+            },
+            {
+              "name": "000000010000000000000002",
+              "low": 0,
+              "high": 16777216,
+              "pages": 4096,
+              "resident": 4096,
+              "dev": 64769,
+              "ino": 284243,
+              "mtime_ns": 1796055252118915501
+            },
+            {
+              "name": "000000010000000000000003",
+              "low": 0,
+              "high": 16777216,
+              "pages": 4096,
+              "resident": 4096,
+              "dev": 64769,
+              "ino": 284244,
+              "mtime_ns": 1796055252130915112
+            },
+            {
+              "name": "000000010000000000000004",
+              "low": 0,
+              "high": 16777216,
+              "pages": 4096,
+              "resident": 4096,
+              "dev": 64769,
+              "ino": 284245,
+              "mtime_ns": 1796055252142914724
+            }
+          ],
+          "page_B": 4096
+        },
+        "predicted_scan_s": 0.9,
+        "reason": "bounded scan fits",
+        "timeout_s": 2.0
+      },
+      "spare": {
+        "route": "sql",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 200,
+        "remaining_s": 8,
+        "observed_ns": 296533857889,
+        "reason": "forecast within SQL capacity"
+      }
+    },
+    {
+      "temperature": "warm",
+      "size_MiB": 160,
+      "observation": {
+        "timeline": 1,
+        "start": 16777216,
+        "cut": 184549376,
+        "span_B": 167772160,
+        "cold_B": 0,
+        "segments": [
+          {
+            "name": "000000010000000000000001",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284242,
+            "mtime_ns": 1796055252043917929
+          },
+          {
+            "name": "000000010000000000000002",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284243,
+            "mtime_ns": 1796055252118915501
+          },
+          {
+            "name": "000000010000000000000003",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284244,
+            "mtime_ns": 1796055252130915112
+          },
+          {
+            "name": "000000010000000000000004",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284245,
+            "mtime_ns": 1796055252142914724
+          },
+          {
+            "name": "000000010000000000000005",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284246,
+            "mtime_ns": 1796055252154914335
+          },
+          {
+            "name": "000000010000000000000006",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284247,
+            "mtime_ns": 1796055252169913850
+          },
+          {
+            "name": "000000010000000000000007",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284248,
+            "mtime_ns": 1796055252183913397
+          },
+          {
+            "name": "000000010000000000000008",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284249,
+            "mtime_ns": 1796055252197912943
+          },
+          {
+            "name": "000000010000000000000009",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284250,
+            "mtime_ns": 1796055252208912587
+          },
+          {
+            "name": "00000001000000000000000A",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 4096,
+            "dev": 64769,
+            "ino": 284251,
+            "mtime_ns": 1796055252222912134
+          }
+        ],
+        "page_B": 4096
+      },
+      "survey_ns": 5852728,
+      "high": {
+        "route": "page",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 5000,
+        "remaining_s": 8,
+        "observed_ns": 296539736699,
+        "survey": {
+          "span_B": 167772160
+        },
+        "reason": "uncovered span exceeds claim"
+      },
+      "spare": {
+        "route": "sql",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 200,
+        "remaining_s": 8,
+        "observed_ns": 296540113812,
+        "reason": "forecast within SQL capacity"
+      }
+    },
+    {
+      "temperature": "cold",
+      "size_MiB": 4,
+      "observation": {
+        "timeline": 1,
+        "start": 16777216,
+        "cut": 20971520,
+        "span_B": 4194304,
+        "cold_B": 4194304,
+        "segments": [
+          {
+            "name": "000000010000000000000001",
+            "low": 0,
+            "high": 4194304,
+            "pages": 1024,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284242,
+            "mtime_ns": 1796055252043917929
+          }
+        ],
+        "page_B": 4096
+      },
+      "survey_ns": 362821,
+      "high": {
+        "route": "page",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 5000,
+        "remaining_s": 8,
+        "observed_ns": 296553627332,
+        "survey": {
+          "timeline": 1,
+          "start": 16777216,
+          "cut": 20971520,
+          "span_B": 4194304,
+          "cold_B": 4194304,
+          "segments": [
+            {
+              "name": "000000010000000000000001",
+              "low": 0,
+              "high": 4194304,
+              "pages": 1024,
+              "resident": 0,
+              "dev": 64769,
+              "ino": 284242,
+              "mtime_ns": 1796055252043917929
+            }
+          ],
+          "page_B": 4096
+        },
+        "predicted_scan_s": 4.43125,
+        "reason": "scan exceeds cold-byte or time budget"
+      },
+      "spare": {
+        "route": "sql",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 200,
+        "remaining_s": 8,
+        "observed_ns": 296554625508,
+        "reason": "forecast within SQL capacity"
+      }
+    },
+    {
+      "temperature": "cold",
+      "size_MiB": 16,
+      "observation": {
+        "timeline": 1,
+        "start": 16777216,
+        "cut": 33554432,
+        "span_B": 16777216,
+        "cold_B": 16777216,
+        "segments": [
+          {
+            "name": "000000010000000000000001",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284242,
+            "mtime_ns": 1796055252043917929
+          }
+        ],
+        "page_B": 4096
+      },
+      "survey_ns": 593231,
+      "high": {
+        "route": "page",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 5000,
+        "remaining_s": 8,
+        "observed_ns": 296555234655,
+        "survey": {
+          "timeline": 1,
+          "start": 16777216,
+          "cut": 33554432,
+          "span_B": 16777216,
+          "cold_B": 16777216,
+          "segments": [
+            {
+              "name": "000000010000000000000001",
+              "low": 0,
+              "high": 16777216,
+              "pages": 4096,
+              "resident": 0,
+              "dev": 64769,
+              "ino": 284242,
+              "mtime_ns": 1796055252043917929
+            }
+          ],
+          "page_B": 4096
+        },
+        "predicted_scan_s": 16.525,
+        "reason": "scan exceeds cold-byte or time budget"
+      },
+      "spare": {
+        "route": "sql",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 200,
+        "remaining_s": 8,
+        "observed_ns": 296556109627,
+        "reason": "forecast within SQL capacity"
+      }
+    },
+    {
+      "temperature": "cold",
+      "size_MiB": 32,
+      "observation": {
+        "timeline": 1,
+        "start": 16777216,
+        "cut": 50331648,
+        "span_B": 33554432,
+        "cold_B": 33554432,
+        "segments": [
+          {
+            "name": "000000010000000000000001",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284242,
+            "mtime_ns": 1796055252043917929
+          },
+          {
+            "name": "000000010000000000000002",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284243,
+            "mtime_ns": 1796055252118915501
+          }
+        ],
+        "page_B": 4096
+      },
+      "survey_ns": 1160045,
+      "high": {
+        "route": "page",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 5000,
+        "remaining_s": 8,
+        "observed_ns": 296557279464,
+        "survey": {
+          "timeline": 1,
+          "start": 16777216,
+          "cut": 50331648,
+          "span_B": 33554432,
+          "cold_B": 33554432,
+          "segments": [
+            {
+              "name": "000000010000000000000001",
+              "low": 0,
+              "high": 16777216,
+              "pages": 4096,
+              "resident": 0,
+              "dev": 64769,
+              "ino": 284242,
+              "mtime_ns": 1796055252043917929
+            },
+            {
+              "name": "000000010000000000000002",
+              "low": 0,
+              "high": 16777216,
+              "pages": 4096,
+              "resident": 0,
+              "dev": 64769,
+              "ino": 284243,
+              "mtime_ns": 1796055252118915501
+            }
+          ],
+          "page_B": 4096
+        },
+        "predicted_scan_s": 32.65,
+        "reason": "scan exceeds cold-byte or time budget"
+      },
+      "spare": {
+        "route": "sql",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 200,
+        "remaining_s": 8,
+        "observed_ns": 296558619129,
+        "reason": "forecast within SQL capacity"
+      }
+    },
+    {
+      "temperature": "cold",
+      "size_MiB": 64,
+      "observation": {
+        "timeline": 1,
+        "start": 16777216,
+        "cut": 83886080,
+        "span_B": 67108864,
+        "cold_B": 67108864,
+        "segments": [
+          {
+            "name": "000000010000000000000001",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284242,
+            "mtime_ns": 1796055252043917929
+          },
+          {
+            "name": "000000010000000000000002",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284243,
+            "mtime_ns": 1796055252118915501
+          },
+          {
+            "name": "000000010000000000000003",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284244,
+            "mtime_ns": 1796055252130915112
+          },
+          {
+            "name": "000000010000000000000004",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284245,
+            "mtime_ns": 1796055252142914724
+          }
+        ],
+        "page_B": 4096
+      },
+      "survey_ns": 2202887,
+      "high": {
+        "route": "page",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 5000,
+        "remaining_s": 8,
+        "observed_ns": 296560834391,
+        "survey": {
+          "timeline": 1,
+          "start": 16777216,
+          "cut": 83886080,
+          "span_B": 67108864,
+          "cold_B": 67108864,
+          "segments": [
+            {
+              "name": "000000010000000000000001",
+              "low": 0,
+              "high": 16777216,
+              "pages": 4096,
+              "resident": 0,
+              "dev": 64769,
+              "ino": 284242,
+              "mtime_ns": 1796055252043917929
+            },
+            {
+              "name": "000000010000000000000002",
+              "low": 0,
+              "high": 16777216,
+              "pages": 4096,
+              "resident": 0,
+              "dev": 64769,
+              "ino": 284243,
+              "mtime_ns": 1796055252118915501
+            },
+            {
+              "name": "000000010000000000000003",
+              "low": 0,
+              "high": 16777216,
+              "pages": 4096,
+              "resident": 0,
+              "dev": 64769,
+              "ino": 284244,
+              "mtime_ns": 1796055252130915112
+            },
+            {
+              "name": "000000010000000000000004",
+              "low": 0,
+              "high": 16777216,
+              "pages": 4096,
+              "resident": 0,
+              "dev": 64769,
+              "ino": 284245,
+              "mtime_ns": 1796055252142914724
+            }
+          ],
+          "page_B": 4096
+        },
+        "predicted_scan_s": 64.9,
+        "reason": "scan exceeds cold-byte or time budget"
+      },
+      "spare": {
+        "route": "sql",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 200,
+        "remaining_s": 8,
+        "observed_ns": 296563367017,
+        "reason": "forecast within SQL capacity"
+      }
+    },
+    {
+      "temperature": "cold",
+      "size_MiB": 160,
+      "observation": {
+        "timeline": 1,
+        "start": 16777216,
+        "cut": 184549376,
+        "span_B": 167772160,
+        "cold_B": 167772160,
+        "segments": [
+          {
+            "name": "000000010000000000000001",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284242,
+            "mtime_ns": 1796055252043917929
+          },
+          {
+            "name": "000000010000000000000002",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284243,
+            "mtime_ns": 1796055252118915501
+          },
+          {
+            "name": "000000010000000000000003",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284244,
+            "mtime_ns": 1796055252130915112
+          },
+          {
+            "name": "000000010000000000000004",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284245,
+            "mtime_ns": 1796055252142914724
+          },
+          {
+            "name": "000000010000000000000005",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284246,
+            "mtime_ns": 1796055252154914335
+          },
+          {
+            "name": "000000010000000000000006",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284247,
+            "mtime_ns": 1796055252169913850
+          },
+          {
+            "name": "000000010000000000000007",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284248,
+            "mtime_ns": 1796055252183913397
+          },
+          {
+            "name": "000000010000000000000008",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284249,
+            "mtime_ns": 1796055252197912943
+          },
+          {
+            "name": "000000010000000000000009",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284250,
+            "mtime_ns": 1796055252208912587
+          },
+          {
+            "name": "00000001000000000000000A",
+            "low": 0,
+            "high": 16777216,
+            "pages": 4096,
+            "resident": 0,
+            "dev": 64769,
+            "ino": 284251,
+            "mtime_ns": 1796055252222912134
+          }
+        ],
+        "page_B": 4096
+      },
+      "survey_ns": 6519580,
+      "high": {
+        "route": "page",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 5000,
+        "remaining_s": 8,
+        "observed_ns": 296569901097,
+        "survey": {
+          "span_B": 167772160
+        },
+        "reason": "uncovered span exceeds claim"
+      },
+      "spare": {
+        "route": "sql",
+        "limits": {
+          "sql_capacity_qps": 400,
+          "decode_Bps": 134217728,
+          "scanner_Bps": 1048576,
+          "max_span_B": 67108864,
+          "max_cold_B": 1048576,
+          "max_scan_s": 2.0,
+          "startup_s": 0.15,
+          "reserve_B": 262144
+        },
+        "offered_qps": 200,
+        "remaining_s": 8,
+        "observed_ns": 296570245544,
+        "reason": "forecast within SQL capacity"
+      }
+    }
+  ],
+  "cap_probe": {
+    "group": "/sys/fs/cgroup/system.slice/geode-distributed-admission-smoke-1796055251.service/decoder",
+    "rbps": 1048576,
+    "aggregate": "253:0 rbps=10485760 wbps=max riops=max wiops=max\n",
+    "readback": "253:0 rbps=1048576 wbps=max riops=max wiops=max\n",
+    "device": "253:0",
+    "direct_B": 4194304,
+    "charged_B": 4194304,
+    "elapsed_s": 4.204431338000006
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "uncounted": true,
+  "scope": "one authenticated driver-to-cache connection",
+  "before": {
+    "machine_sha256": "01e4fdbd175d0bea8d90f5ea4fc2db9378e9601b178f60e5d97779871197ddc1",
+    "processes": [
+      {
+        "role": "locator",
+        "component": "geode",
+        "pid": 2191,
+        "cgroup": "0::/user.slice/user-501.slice/session-4.scope",
+        "start_abstime": 73912,
+        "user_ns": 8860000000,
+        "system_ns": 540000000,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 90112
+      },
+      {
+        "role": "member-a",
+        "component": "geode",
+        "pid": 2254,
+        "cgroup": "0::/user.slice/user-501.slice/session-4.scope",
+        "start_abstime": 74360,
+        "user_ns": 9730000000,
+        "system_ns": 560000000,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 73728
+      },
+      {
+        "role": "member-b",
+        "component": "geode",
+        "pid": 2332,
+        "cgroup": "0::/user.slice/user-501.slice/session-4.scope",
+        "start_abstime": 74883,
+        "user_ns": 9750000000,
+        "system_ns": 620000000,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 61440
+      },
+      {
+        "role": "gateway",
+        "component": "geode",
+        "pid": 2414,
+        "cgroup": "0::/user.slice/user-501.slice/session-4.scope",
+        "start_abstime": 75408,
+        "user_ns": 8120000000,
+        "system_ns": 500000000,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 40960
+      }
+    ]
+  },
+  "after": {
+    "machine_sha256": "01e4fdbd175d0bea8d90f5ea4fc2db9378e9601b178f60e5d97779871197ddc1",
+    "processes": [
+      {
+        "role": "locator",
+        "component": "geode",
+        "pid": 2191,
+        "cgroup": "0::/user.slice/user-501.slice/session-4.scope",
+        "start_abstime": 73912,
+        "user_ns": 8870000000,
+        "system_ns": 540000000,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 90112
+      },
+      {
+        "role": "member-a",
+        "component": "geode",
+        "pid": 2254,
+        "cgroup": "0::/user.slice/user-501.slice/session-4.scope",
+        "start_abstime": 74360,
+        "user_ns": 9950000000,
+        "system_ns": 590000000,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 73728
+      },
+      {
+        "role": "member-b",
+        "component": "geode",
+        "pid": 2332,
+        "cgroup": "0::/user.slice/user-501.slice/session-4.scope",
+        "start_abstime": 74883,
+        "user_ns": 10110000000,
+        "system_ns": 660000000,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 61440
+      },
+      {
+        "role": "gateway",
+        "component": "geode",
+        "pid": 2414,
+        "cgroup": "0::/user.slice/user-501.slice/session-4.scope",
+        "start_abstime": 75408,
+        "user_ns": 8250000000,
+        "system_ns": 520000000,
+        "disk_read_bytes": 0,
+        "disk_write_bytes": 40960
+      }
+    ]
+  },
+  "cpu_ns": {
+    "locator": 10000000,
+    "member-a": 250000000,
+    "member-b": 400000000,
+    "gateway": 150000000
+  },
+  "owners": [
+    "member-a",
+    "member-b"
+  ],
+  "gateway_probe": {
+    "rebuild": {
+      "1": {
+        "epoch": 1,
+        "member": "member-b",
+        "reason": "served",
+        "certified": true,
+        "value": "row"
+      },
+      "3": {
+        "epoch": 1,
+        "member": "member-b",
+        "reason": "rebuild-mismatch",
+        "certified": false,
+        "value": null
+      },
+      "5": {
+        "epoch": 1,
+        "member": "member-b",
+        "reason": "missing-entry",
+        "certified": false,
+        "value": null
+      },
+      "4": {
+        "epoch": 1,
+        "member": "member-a",
+        "reason": "rebuild-mismatch",
+        "certified": false,
+        "value": null
+      },
+      "2": {
+        "epoch": 1,
+        "member": "member-a",
+        "reason": "served",
+        "certified": true,
+        "value": null
+      }
+    },
+    "old_epoch": {
+      "epoch": 1,
+      "member": null,
+      "reason": "stale-epoch",
+      "certified": false,
+      "value": null
+    },
+    "receipt": {
+      "epoch": 1,
+      "member": "member-b",
+      "reason": "rebuild-mismatch",
+      "certified": false,
+      "value": null
+    },
+    "raw": {
+      "epoch": 1,
+      "member": "member-b",
+      "reason": "rebuild-mismatch",
+      "certified": false,
+      "value": null
+    }
+  },
+  "late_delivery": {
+    "1": {
+      "epoch": 2,
+      "member": "member-b",
+      "reason": "stale-epoch",
+      "certified": false,
+      "value": null
+    }
+  },
+  "stale_put_applied": false,
+  "owner_replies": [
+    {
+      "keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "epoch": 1,
+      "mode": "rebuilt",
+      "result": {
+        "1": {
+          "epoch": 1,
+          "member": "member-b",
+          "reason": "served",
+          "certified": true,
+          "value": "row"
+        },
+        "3": {
+          "epoch": 1,
+          "member": "member-b",
+          "reason": "rebuild-mismatch",
+          "certified": false,
+          "value": null
+        },
+        "5": {
+          "epoch": 1,
+          "member": "member-b",
+          "reason": "missing-entry",
+          "certified": false,
+          "value": null
+        },
+        "4": {
+          "epoch": 1,
+          "member": "member-a",
+          "reason": "rebuild-mismatch",
+          "certified": false,
+          "value": null
+        },
+        "2": {
+          "epoch": 1,
+          "member": "member-a",
+          "reason": "served",
+          "certified": true,
+          "value": null
+        }
+      }
+    },
+    {
+      "keys": [
+        "1"
+      ],
+      "epoch": 0,
+      "mode": "rebuilt",
+      "result": {
+        "1": {
+          "epoch": 1,
+          "member": null,
+          "reason": "stale-epoch",
+          "certified": false,
+          "value": null
+        }
+      }
+    },
+    {
+      "keys": [
+        "1"
+      ],
+      "epoch": 1,
+      "mode": "certify",
+      "result": {
+        "1": {
+          "epoch": 1,
+          "member": "member-b",
+          "reason": "rebuild-mismatch",
+          "certified": false,
+          "value": null
+        }
+      }
+    },
+    {
+      "keys": [
+        "1"
+      ],
+      "epoch": 1,
+      "mode": "raw",
+      "result": {
+        "1": {
+          "epoch": 1,
+          "member": "member-b",
+          "reason": "rebuild-mismatch",
+          "certified": false,
+          "value": null
+        }
+      }
+    },
+    {
+      "keys": [
+        "1"
+      ],
+      "epoch": 1,
+      "mode": "rebuilt",
+      "result": {
+        "1": {
+          "epoch": 2,
+          "member": "member-b",
+          "reason": "stale-epoch",
+          "certified": false,
+          "value": null
+        }
+      }
+    }
+  ],
+  "stdio_bytes": {
+    "tx_bytes": 1205,
+    "rx_bytes": 4239
+  }
+}

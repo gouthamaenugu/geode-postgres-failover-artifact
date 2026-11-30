@@ -1,0 +1,105 @@
+{
+  "decision": {
+    "route": "wal",
+    "limits": {
+      "sql_capacity_qps": 200,
+      "decode_Bps": 268435456,
+      "scanner_Bps": 1048576,
+      "max_span_B": 536870912,
+      "max_cold_B": 1048576,
+      "max_scan_s": 2.0,
+      "startup_s": 0.15,
+      "reserve_B": 262144
+    },
+    "offered_qps": 5000,
+    "remaining_s": 8,
+    "observed_ns": 462138370511,
+    "survey": {
+      "timeline": 1,
+      "start": 50368168,
+      "cut": 50368608,
+      "span_B": 440,
+      "cold_B": 0,
+      "segments": [
+        {
+          "name": "000000010000000000000003",
+          "low": 36520,
+          "high": 36960,
+          "pages": 2,
+          "resident": 2,
+          "dev": 64769,
+          "ino": 526456,
+          "mtime_ns": 1796055417299393793
+        }
+      ],
+      "page_B": 4096
+    },
+    "predicted_scan_s": 0.40000163912773135,
+    "reason": "bounded scan fits",
+    "timeout_s": 2.0
+  },
+  "floor": 50335208,
+  "cut": 50368608,
+  "prefix_files": 1,
+  "oracle": "verified",
+  "accepted": {
+    "route": "staged",
+    "complete": true,
+    "guard_timing": {
+      "scanner_group": "/sys/fs/cgroup/system.slice/geode-distributed-native-smoke-1796055410.service/decoder",
+      "scanner_Bps": 1048576,
+      "checked_binding_ns": 6374,
+      "verified_winner_before_ns": 85367,
+      "verified_winner_after_ns": 85742
+    },
+    "attempts": [
+      {
+        "route": "staged",
+        "error": null,
+        "decoded_B": 12384
+      }
+    ]
+  },
+  "rejected": {
+    "route": "demand-sql",
+    "complete": false,
+    "guard_timing": {
+      "scanner_group": "/sys/fs/cgroup/system.slice/geode-distributed-native-smoke-1796055410.service/decoder",
+      "scanner_Bps": 1048576,
+      "checked_binding_ns": 5250,
+      "verified_winner_before_ns": 45162,
+      "verified_winner_after_ns": 35163
+    },
+    "attempts": [
+      {
+        "route": "staged",
+        "error": "ValueError: Native attempt exceeds the admitted WAL coordinates",
+        "decoded_B": null
+      },
+      {
+        "route": "full-wal",
+        "error": "ValueError: Native attempt exceeds the admitted WAL coordinates",
+        "decoded_B": null
+      }
+    ]
+  },
+  "native": {
+    "pid": 1959,
+    "page_size": 4096,
+    "range_pages": 2,
+    "range_resident": 2,
+    "range_unavailable": 0,
+    "completed_scan": true,
+    "start_ns": 462342740257,
+    "end_ns": 462342797085,
+    "proc_read_before": 0,
+    "proc_read_after": 0,
+    "host_read_before": 1820533760,
+    "host_read_after": 1820533760,
+    "timeline": 1,
+    "floor": 50368168,
+    "cut": 50368608,
+    "system_identifier": 7713999271574959983
+  },
+  "gateway_exercised": false
+}

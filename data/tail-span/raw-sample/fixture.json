@@ -1,0 +1,20 @@
+{
+  "starts": {
+    "4": 215279096,
+    "16": 202561960,
+    "32": 185748984,
+    "64": 152131384,
+    "160": 51732600
+  },
+  "cut": 219366688,
+  "system": "7713998328145075891",
+  "segment_size": 16777216,
+  "promotion": {
+    "origin_tli": 1,
+    "target_tli": 2,
+    "fork_lsn": 219366688,
+    "replay_end": 219366688,
+    "ancestor_end": 219366688,
+    "history": "1\t0/D134520\tno recovery target specified\n"
+  }
+}

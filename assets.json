@@ -1,0 +1,102 @@
+{
+  "distributed": {
+    "bytes": 13403666,
+    "commands": [
+      [
+        "verify.py"
+      ]
+    ],
+    "file": "distributed-linux-public-v1.tar.gz",
+    "sha256": "c21182f938da0cbf6efdab0d58ec76be5f9ce2db9bddb6ef154df470dc932eea",
+    "working_dir": "distributed-linux-review"
+  },
+  "early-trials": {
+    "bytes": 107969292,
+    "commands": [
+      [
+        "manuscript/review_tools/verify_reviewer_artifact.py"
+      ]
+    ],
+    "file": "geode-cache-review-artifact.tar.gz",
+    "sha256": "6697580c5e7175d4c16ff7170616fc120886a9cf337a6009fcae08f2a0d9c92a",
+    "working_dir": "."
+  },
+  "history": {
+    "bytes": 417713,
+    "commands": [
+      [
+        "scripts/verify_managed_history.py",
+        "results/managed-history/sibling-promotion.json",
+        "--manifest",
+        "SHA256.json",
+        "--smoke",
+        "canonical-smoke"
+      ]
+    ],
+    "file": "managed-history-review.tar.gz",
+    "sha256": "48129027cd4f616382b166100d8d93bdf26b03822bd7c02080a9d32adc15b477",
+    "working_dir": "managed-history"
+  },
+  "operating": {
+    "bytes": 42988425,
+    "commands": [
+      [
+        "verify.py"
+      ]
+    ],
+    "file": "operating-challenge-public-v1.tar.gz",
+    "sha256": "0757c18086729bf470db5c3da7b41b3a7dd02a426427d10f219e260d4c10bb8c",
+    "working_dir": "operating-challenge-review"
+  },
+  "pilots": {
+    "bytes": 7213514,
+    "commands": [
+      [
+        "review.py"
+      ]
+    ],
+    "file": "recovery-pilots-review.tar.gz",
+    "sha256": "680d65847995248128c53d1aa156fac3fbe085b56af01b4362bae82edcf8b6d2",
+    "working_dir": "."
+  },
+  "primary": {
+    "bytes": 186757120,
+    "commands": [
+      [
+        "scripts/verify_primary_revision.py",
+        "primary"
+      ],
+      [
+        "scripts/verify_candidate_revision.py",
+        "order",
+        "fence"
+      ]
+    ],
+    "file": "primary-revision-review.tar",
+    "sha256": "75180f991c378175f2c53692ab70866cc092cf98d0d7c69e9e4659829cd5e9b5",
+    "working_dir": "."
+  },
+  "receipt-age": {
+    "bytes": 7840216,
+    "commands": [
+      [
+        "audit_receipt_age.py",
+        "."
+      ]
+    ],
+    "file": "receipt-age-review.tar.gz",
+    "sha256": "23b32f83f48fc2f1168bc3225cc7bf7f8431c652117be92152d19c969ab03e41",
+    "working_dir": "receipt-age"
+  },
+  "sensitivity": {
+    "bytes": 28414519,
+    "commands": [
+      [
+        "verify.py"
+      ]
+    ],
+    "file": "cap-sensitivity-public-v1.tar.gz",
+    "sha256": "de5f188b63ad9abc96613d74e1003512ee2c93c773e8aa8b832e153104898c4a",
+    "working_dir": "cap-sensitivity-review"
+  }
+}
