@@ -1,0 +1,16 @@
+{
+  "archive": "reopening-replication-review.tar.gz",
+  "bytes": 89755853,
+  "checks": "Credential, actual provider identifier, personal path, archive member and metadata checks passed.",
+  "examined": {
+    "file_bodies": 945,
+    "gzip_headers": 19,
+    "physical_tar_headers": 981,
+    "tar_archives": 1,
+    "tar_headers": 945
+  },
+  "private_and_public_endpoints_identical": true,
+  "private_provider_identifiers_checked": 26,
+  "sha256": "2d5006b52f8182c0378de76413843ac0251b43eb106b559b88af95aaad8332bd",
+  "source_freeze_verified": true
+}

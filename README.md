@@ -2,7 +2,13 @@
 
 The artifact contains synthetic PostgreSQL 18.7 and Apache Geode 2.0.3 observations, the implementation, and independent offline replay programs. The historical operating trial includes 48 physical failovers. Each arm retains its assigned foreground offers, SQL oracle, batch outcomes, proof or page evidence, companion observations, and sampled resource counters.
 
-## Replay
+## Write reopening across three placements
+
+The [v1.2.0 release](https://github.com/gouthamaenugu/geode-postgres-failover-artifact/releases/tag/v1.2.0) adds 54 matched promotions on three fresh cloud placements. It compares adaptive recovery with SQL at the same four-second delay and SQL that reopens writes at the earliest eligible time. Each block uses one target transaction updating 16 hot keys.
+
+Download the attached `reopening-replication-review.tar.gz` and verify its SHA-256 digest against `reopening-replication-public-audit.json`. Extract the archive and run `python3 -B replay.py --out ../reopening-results` **from its extracted directory**. It contains all observations, both scorers and the plot generator for the new comparison. The earlier [v1.1.0 archives](https://github.com/gouthamaenugu/geode-postgres-failover-artifact/releases/tag/v1.1.0) and their root-level replay commands are described below.
+
+## Replay the earlier failover studies
 
 Use CPython 3.11.15 for the v1.1.0 replay. The frozen scorers compare their numerical output with exact stored reference values. The repository-local check uses the standard library. The distributed scorers also import the study's pinned Psycopg dependency. Install Matplotlib to regenerate the operating figures.
 
